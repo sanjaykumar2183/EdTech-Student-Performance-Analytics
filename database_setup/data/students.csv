@@ -1,0 +1,1001 @@
+student_id,student_name,batch,stream,city,scholarship_pct,enrollment_date,dropout_status,dropout_week
+STU0001,Student 0001,Evening,JEE Main,Karimnagar,10,2025-06-01,Dropped Out,33
+STU0002,Student 0002,Evening,Foundation,Warangal,10,2025-06-01,Enrolled,53
+STU0003,Student 0003,Weekend,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0004,Student 0004,Morning,JEE Advanced,Khammam,0,2025-06-01,Enrolled,53
+STU0005,Student 0005,Weekend,JEE Main,Nizamabad,20,2025-06-01,Enrolled,53
+STU0006,Student 0006,Weekend,JEE Main,Karimnagar,10,2025-06-01,Enrolled,53
+STU0007,Student 0007,Evening,JEE Advanced,Nizamabad,20,2025-06-01,Dropped Out,45
+STU0008,Student 0008,Morning,JEE Main,Nizamabad,50,2025-06-01,Enrolled,53
+STU0009,Student 0009,Evening,JEE Advanced,Hyderabad,0,2025-06-01,Enrolled,53
+STU0010,Student 0010,Morning,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0011,Student 0011,Weekend,JEE Advanced,Khammam,0,2025-06-01,Enrolled,53
+STU0012,Student 0012,Evening,JEE Advanced,Warangal,0,2025-06-01,Enrolled,53
+STU0013,Student 0013,Weekend,JEE Advanced,Khammam,20,2025-06-01,Enrolled,53
+STU0014,Student 0014,Evening,JEE Main,Hyderabad,50,2025-06-01,Dropped Out,30
+STU0015,Student 0015,Evening,JEE Advanced,Warangal,50,2025-06-01,Dropped Out,48
+STU0016,Student 0016,Evening,Foundation,Vijayawada,30,2025-06-01,Enrolled,53
+STU0017,Student 0017,Evening,JEE Main,Karimnagar,10,2025-06-01,Enrolled,53
+STU0018,Student 0018,Weekend,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0019,Student 0019,Morning,JEE Advanced,Warangal,10,2025-06-01,Dropped Out,43
+STU0020,Student 0020,Weekend,JEE Main,Karimnagar,10,2025-06-01,Enrolled,53
+STU0021,Student 0021,Weekend,JEE Advanced,Warangal,50,2025-06-01,Enrolled,53
+STU0022,Student 0022,Weekend,JEE Advanced,Khammam,20,2025-06-01,Enrolled,53
+STU0023,Student 0023,Evening,JEE Main,Khammam,0,2025-06-01,Enrolled,53
+STU0024,Student 0024,Weekend,JEE Advanced,Warangal,0,2025-06-01,Enrolled,53
+STU0025,Student 0025,Morning,JEE Advanced,Karimnagar,0,2025-06-01,Enrolled,53
+STU0026,Student 0026,Weekend,JEE Main,Warangal,75,2025-06-01,Enrolled,53
+STU0027,Student 0027,Morning,Foundation,Vijayawada,0,2025-06-01,Enrolled,53
+STU0028,Student 0028,Morning,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0029,Student 0029,Evening,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0030,Student 0030,Morning,JEE Advanced,Hyderabad,50,2025-06-01,Enrolled,53
+STU0031,Student 0031,Morning,JEE Main,Warangal,20,2025-06-01,Enrolled,53
+STU0032,Student 0032,Weekend,JEE Advanced,Khammam,30,2025-06-01,Enrolled,53
+STU0033,Student 0033,Morning,JEE Main,Warangal,10,2025-06-01,Enrolled,53
+STU0034,Student 0034,Evening,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0035,Student 0035,Morning,JEE Main,Karimnagar,50,2025-06-01,Dropped Out,31
+STU0036,Student 0036,Weekend,JEE Advanced,Hyderabad,0,2025-06-01,Enrolled,53
+STU0037,Student 0037,Weekend,JEE Advanced,Warangal,0,2025-06-01,Enrolled,53
+STU0038,Student 0038,Evening,JEE Advanced,Warangal,20,2025-06-01,Enrolled,53
+STU0039,Student 0039,Evening,Foundation,Khammam,0,2025-06-01,Enrolled,53
+STU0040,Student 0040,Weekend,JEE Advanced,Khammam,0,2025-06-01,Enrolled,53
+STU0041,Student 0041,Weekend,JEE Advanced,Nizamabad,50,2025-06-01,Enrolled,53
+STU0042,Student 0042,Morning,JEE Main,Warangal,20,2025-06-01,Enrolled,53
+STU0043,Student 0043,Evening,Foundation,Karimnagar,0,2025-06-01,Enrolled,53
+STU0044,Student 0044,Weekend,JEE Advanced,Karimnagar,10,2025-06-01,Enrolled,53
+STU0045,Student 0045,Morning,Foundation,Khammam,30,2025-06-01,Enrolled,53
+STU0046,Student 0046,Weekend,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0047,Student 0047,Morning,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0048,Student 0048,Weekend,JEE Advanced,Warangal,30,2025-06-01,Enrolled,53
+STU0049,Student 0049,Morning,JEE Main,Karimnagar,30,2025-06-01,Enrolled,53
+STU0050,Student 0050,Morning,JEE Main,Khammam,100,2025-06-01,Enrolled,53
+STU0051,Student 0051,Weekend,Foundation,Hyderabad,10,2025-06-01,Enrolled,53
+STU0052,Student 0052,Weekend,JEE Main,Hyderabad,0,2025-06-01,Dropped Out,28
+STU0053,Student 0053,Weekend,JEE Main,Nizamabad,20,2025-06-01,Enrolled,53
+STU0054,Student 0054,Weekend,JEE Main,Hyderabad,30,2025-06-01,Enrolled,53
+STU0055,Student 0055,Evening,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0056,Student 0056,Morning,JEE Advanced,Karimnagar,20,2025-06-01,Enrolled,53
+STU0057,Student 0057,Morning,Foundation,Vijayawada,0,2025-06-01,Dropped Out,41
+STU0058,Student 0058,Evening,Foundation,Khammam,50,2025-06-01,Enrolled,53
+STU0059,Student 0059,Morning,JEE Advanced,Khammam,50,2025-06-01,Enrolled,53
+STU0060,Student 0060,Weekend,JEE Advanced,Warangal,10,2025-06-01,Enrolled,53
+STU0061,Student 0061,Morning,JEE Main,Hyderabad,75,2025-06-01,Enrolled,53
+STU0062,Student 0062,Morning,Foundation,Hyderabad,100,2025-06-01,Enrolled,53
+STU0063,Student 0063,Morning,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0064,Student 0064,Morning,JEE Main,Khammam,10,2025-06-01,Enrolled,53
+STU0065,Student 0065,Morning,Foundation,Karimnagar,30,2025-06-01,Enrolled,53
+STU0066,Student 0066,Evening,Foundation,Nizamabad,0,2025-06-01,Enrolled,53
+STU0067,Student 0067,Morning,JEE Main,Warangal,10,2025-06-01,Enrolled,53
+STU0068,Student 0068,Evening,JEE Advanced,Khammam,0,2025-06-01,Enrolled,53
+STU0069,Student 0069,Weekend,JEE Main,Nizamabad,75,2025-06-01,Enrolled,53
+STU0070,Student 0070,Evening,JEE Main,Nizamabad,10,2025-06-01,Dropped Out,34
+STU0071,Student 0071,Evening,JEE Main,Vijayawada,50,2025-06-01,Enrolled,53
+STU0072,Student 0072,Morning,JEE Main,Nizamabad,10,2025-06-01,Enrolled,53
+STU0073,Student 0073,Morning,JEE Main,Karimnagar,0,2025-06-01,Dropped Out,33
+STU0074,Student 0074,Morning,JEE Main,Vijayawada,50,2025-06-01,Dropped Out,30
+STU0075,Student 0075,Weekend,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0076,Student 0076,Evening,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0077,Student 0077,Morning,Foundation,Khammam,10,2025-06-01,Dropped Out,35
+STU0078,Student 0078,Evening,JEE Advanced,Nizamabad,30,2025-06-01,Enrolled,53
+STU0079,Student 0079,Weekend,Foundation,Nizamabad,10,2025-06-01,Enrolled,53
+STU0080,Student 0080,Evening,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0081,Student 0081,Evening,JEE Advanced,Vijayawada,10,2025-06-01,Enrolled,53
+STU0082,Student 0082,Weekend,JEE Advanced,Khammam,0,2025-06-01,Enrolled,53
+STU0083,Student 0083,Evening,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0084,Student 0084,Evening,JEE Main,Karimnagar,20,2025-06-01,Dropped Out,33
+STU0085,Student 0085,Morning,JEE Main,Hyderabad,0,2025-06-01,Dropped Out,39
+STU0086,Student 0086,Morning,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0087,Student 0087,Weekend,JEE Main,Karimnagar,30,2025-06-01,Enrolled,53
+STU0088,Student 0088,Evening,JEE Main,Vijayawada,30,2025-06-01,Enrolled,53
+STU0089,Student 0089,Evening,JEE Main,Khammam,0,2025-06-01,Enrolled,53
+STU0090,Student 0090,Evening,JEE Advanced,Karimnagar,10,2025-06-01,Enrolled,53
+STU0091,Student 0091,Morning,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0092,Student 0092,Weekend,JEE Main,Vijayawada,75,2025-06-01,Enrolled,53
+STU0093,Student 0093,Morning,JEE Advanced,Karimnagar,0,2025-06-01,Enrolled,53
+STU0094,Student 0094,Weekend,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0095,Student 0095,Evening,JEE Main,Warangal,10,2025-06-01,Enrolled,53
+STU0096,Student 0096,Morning,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0097,Student 0097,Morning,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0098,Student 0098,Weekend,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0099,Student 0099,Morning,JEE Main,Khammam,30,2025-06-01,Enrolled,53
+STU0100,Student 0100,Morning,JEE Main,Karimnagar,30,2025-06-01,Enrolled,53
+STU0101,Student 0101,Weekend,Foundation,Warangal,30,2025-06-01,Enrolled,53
+STU0102,Student 0102,Morning,Foundation,Karimnagar,50,2025-06-01,Enrolled,53
+STU0103,Student 0103,Morning,JEE Main,Nizamabad,10,2025-06-01,Enrolled,53
+STU0104,Student 0104,Morning,JEE Main,Khammam,75,2025-06-01,Enrolled,53
+STU0105,Student 0105,Weekend,JEE Main,Hyderabad,30,2025-06-01,Dropped Out,36
+STU0106,Student 0106,Morning,JEE Advanced,Vijayawada,50,2025-06-01,Enrolled,53
+STU0107,Student 0107,Morning,JEE Advanced,Warangal,30,2025-06-01,Dropped Out,43
+STU0108,Student 0108,Morning,JEE Main,Karimnagar,10,2025-06-01,Enrolled,53
+STU0109,Student 0109,Morning,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0110,Student 0110,Morning,JEE Main,Vijayawada,10,2025-06-01,Enrolled,53
+STU0111,Student 0111,Morning,Foundation,Khammam,0,2025-06-01,Enrolled,53
+STU0112,Student 0112,Morning,Foundation,Karimnagar,20,2025-06-01,Dropped Out,51
+STU0113,Student 0113,Evening,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0114,Student 0114,Weekend,JEE Advanced,Hyderabad,0,2025-06-01,Enrolled,53
+STU0115,Student 0115,Morning,JEE Main,Warangal,75,2025-06-01,Dropped Out,29
+STU0116,Student 0116,Morning,JEE Advanced,Khammam,30,2025-06-01,Enrolled,53
+STU0117,Student 0117,Weekend,Foundation,Vijayawada,20,2025-06-01,Enrolled,53
+STU0118,Student 0118,Weekend,JEE Main,Khammam,10,2025-06-01,Enrolled,53
+STU0119,Student 0119,Evening,JEE Main,Karimnagar,20,2025-06-01,Enrolled,53
+STU0120,Student 0120,Morning,JEE Advanced,Karimnagar,50,2025-06-01,Enrolled,53
+STU0121,Student 0121,Evening,JEE Main,Vijayawada,30,2025-06-01,Enrolled,53
+STU0122,Student 0122,Morning,JEE Advanced,Karimnagar,30,2025-06-01,Enrolled,53
+STU0123,Student 0123,Morning,JEE Main,Hyderabad,20,2025-06-01,Enrolled,53
+STU0124,Student 0124,Morning,Foundation,Hyderabad,10,2025-06-01,Enrolled,53
+STU0125,Student 0125,Evening,JEE Main,Vijayawada,30,2025-06-01,Enrolled,53
+STU0126,Student 0126,Morning,JEE Main,Karimnagar,100,2025-06-01,Enrolled,53
+STU0127,Student 0127,Evening,JEE Main,Karimnagar,10,2025-06-01,Enrolled,53
+STU0128,Student 0128,Morning,JEE Main,Vijayawada,10,2025-06-01,Enrolled,53
+STU0129,Student 0129,Morning,JEE Main,Warangal,10,2025-06-01,Dropped Out,28
+STU0130,Student 0130,Weekend,JEE Advanced,Nizamabad,10,2025-06-01,Enrolled,53
+STU0131,Student 0131,Weekend,JEE Main,Karimnagar,100,2025-06-01,Enrolled,53
+STU0132,Student 0132,Morning,JEE Main,Hyderabad,30,2025-06-01,Enrolled,53
+STU0133,Student 0133,Evening,JEE Main,Vijayawada,10,2025-06-01,Enrolled,53
+STU0134,Student 0134,Morning,JEE Main,Nizamabad,10,2025-06-01,Enrolled,53
+STU0135,Student 0135,Morning,Foundation,Nizamabad,10,2025-06-01,Enrolled,53
+STU0136,Student 0136,Evening,Foundation,Warangal,0,2025-06-01,Enrolled,53
+STU0137,Student 0137,Morning,JEE Main,Khammam,20,2025-06-01,Enrolled,53
+STU0138,Student 0138,Evening,JEE Advanced,Karimnagar,50,2025-06-01,Enrolled,53
+STU0139,Student 0139,Evening,JEE Advanced,Vijayawada,30,2025-06-01,Enrolled,53
+STU0140,Student 0140,Morning,Foundation,Karimnagar,0,2025-06-01,Enrolled,53
+STU0141,Student 0141,Morning,JEE Main,Khammam,30,2025-06-01,Enrolled,53
+STU0142,Student 0142,Morning,JEE Main,Warangal,30,2025-06-01,Enrolled,53
+STU0143,Student 0143,Weekend,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0144,Student 0144,Evening,Foundation,Vijayawada,30,2025-06-01,Enrolled,53
+STU0145,Student 0145,Morning,JEE Advanced,Hyderabad,30,2025-06-01,Enrolled,53
+STU0146,Student 0146,Morning,JEE Main,Khammam,50,2025-06-01,Dropped Out,44
+STU0147,Student 0147,Evening,JEE Main,Khammam,0,2025-06-01,Enrolled,53
+STU0148,Student 0148,Morning,JEE Advanced,Karimnagar,0,2025-06-01,Enrolled,53
+STU0149,Student 0149,Evening,Foundation,Khammam,20,2025-06-01,Dropped Out,52
+STU0150,Student 0150,Weekend,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0151,Student 0151,Evening,JEE Advanced,Karimnagar,10,2025-06-01,Enrolled,53
+STU0152,Student 0152,Morning,JEE Main,Vijayawada,50,2025-06-01,Dropped Out,32
+STU0153,Student 0153,Morning,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0154,Student 0154,Morning,JEE Main,Warangal,20,2025-06-01,Enrolled,53
+STU0155,Student 0155,Evening,JEE Advanced,Karimnagar,100,2025-06-01,Enrolled,53
+STU0156,Student 0156,Weekend,Foundation,Karimnagar,20,2025-06-01,Enrolled,53
+STU0157,Student 0157,Morning,JEE Main,Hyderabad,20,2025-06-01,Enrolled,53
+STU0158,Student 0158,Evening,JEE Main,Karimnagar,20,2025-06-01,Enrolled,53
+STU0159,Student 0159,Evening,JEE Main,Khammam,0,2025-06-01,Dropped Out,29
+STU0160,Student 0160,Morning,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0161,Student 0161,Morning,JEE Main,Khammam,30,2025-06-01,Enrolled,53
+STU0162,Student 0162,Morning,JEE Main,Karimnagar,10,2025-06-01,Enrolled,53
+STU0163,Student 0163,Evening,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0164,Student 0164,Evening,JEE Main,Nizamabad,0,2025-06-01,Dropped Out,41
+STU0165,Student 0165,Evening,JEE Main,Karimnagar,50,2025-06-01,Dropped Out,34
+STU0166,Student 0166,Weekend,JEE Advanced,Nizamabad,0,2025-06-01,Enrolled,53
+STU0167,Student 0167,Weekend,JEE Main,Hyderabad,30,2025-06-01,Enrolled,53
+STU0168,Student 0168,Weekend,JEE Advanced,Hyderabad,10,2025-06-01,Enrolled,53
+STU0169,Student 0169,Weekend,Foundation,Karimnagar,20,2025-06-01,Enrolled,53
+STU0170,Student 0170,Weekend,JEE Advanced,Warangal,0,2025-06-01,Enrolled,53
+STU0171,Student 0171,Weekend,JEE Main,Warangal,0,2025-06-01,Dropped Out,31
+STU0172,Student 0172,Evening,JEE Main,Vijayawada,20,2025-06-01,Dropped Out,38
+STU0173,Student 0173,Weekend,JEE Advanced,Nizamabad,30,2025-06-01,Enrolled,53
+STU0174,Student 0174,Weekend,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0175,Student 0175,Evening,JEE Main,Khammam,10,2025-06-01,Enrolled,53
+STU0176,Student 0176,Evening,JEE Main,Vijayawada,10,2025-06-01,Enrolled,53
+STU0177,Student 0177,Evening,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0178,Student 0178,Weekend,JEE Main,Hyderabad,20,2025-06-01,Enrolled,53
+STU0179,Student 0179,Evening,JEE Advanced,Khammam,0,2025-06-01,Enrolled,53
+STU0180,Student 0180,Weekend,JEE Main,Hyderabad,20,2025-06-01,Enrolled,53
+STU0181,Student 0181,Weekend,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0182,Student 0182,Weekend,JEE Advanced,Nizamabad,20,2025-06-01,Enrolled,53
+STU0183,Student 0183,Morning,JEE Main,Karimnagar,10,2025-06-01,Dropped Out,42
+STU0184,Student 0184,Evening,JEE Advanced,Warangal,20,2025-06-01,Dropped Out,49
+STU0185,Student 0185,Weekend,JEE Main,Hyderabad,10,2025-06-01,Enrolled,53
+STU0186,Student 0186,Weekend,JEE Main,Nizamabad,75,2025-06-01,Enrolled,53
+STU0187,Student 0187,Weekend,Foundation,Vijayawada,20,2025-06-01,Enrolled,53
+STU0188,Student 0188,Evening,JEE Main,Hyderabad,50,2025-06-01,Dropped Out,47
+STU0189,Student 0189,Evening,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0190,Student 0190,Morning,Foundation,Karimnagar,10,2025-06-01,Enrolled,53
+STU0191,Student 0191,Weekend,JEE Advanced,Warangal,0,2025-06-01,Enrolled,53
+STU0192,Student 0192,Morning,JEE Advanced,Vijayawada,10,2025-06-01,Enrolled,53
+STU0193,Student 0193,Evening,JEE Main,Hyderabad,30,2025-06-01,Enrolled,53
+STU0194,Student 0194,Weekend,JEE Main,Nizamabad,50,2025-06-01,Enrolled,53
+STU0195,Student 0195,Evening,JEE Advanced,Karimnagar,20,2025-06-01,Enrolled,53
+STU0196,Student 0196,Morning,JEE Main,Nizamabad,30,2025-06-01,Enrolled,53
+STU0197,Student 0197,Morning,JEE Main,Hyderabad,0,2025-06-01,Dropped Out,29
+STU0198,Student 0198,Weekend,JEE Advanced,Vijayawada,0,2025-06-01,Enrolled,53
+STU0199,Student 0199,Evening,JEE Main,Warangal,50,2025-06-01,Enrolled,53
+STU0200,Student 0200,Morning,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0201,Student 0201,Evening,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0202,Student 0202,Morning,JEE Main,Warangal,75,2025-06-01,Enrolled,53
+STU0203,Student 0203,Weekend,JEE Advanced,Nizamabad,75,2025-06-01,Enrolled,53
+STU0204,Student 0204,Morning,Foundation,Karimnagar,30,2025-06-01,Enrolled,53
+STU0205,Student 0205,Morning,JEE Main,Nizamabad,10,2025-06-01,Enrolled,53
+STU0206,Student 0206,Morning,JEE Main,Hyderabad,50,2025-06-01,Enrolled,53
+STU0207,Student 0207,Evening,JEE Main,Khammam,0,2025-06-01,Enrolled,53
+STU0208,Student 0208,Evening,JEE Main,Vijayawada,10,2025-06-01,Enrolled,53
+STU0209,Student 0209,Weekend,JEE Main,Warangal,10,2025-06-01,Enrolled,53
+STU0210,Student 0210,Evening,Foundation,Warangal,75,2025-06-01,Enrolled,53
+STU0211,Student 0211,Morning,JEE Main,Khammam,75,2025-06-01,Enrolled,53
+STU0212,Student 0212,Morning,JEE Main,Khammam,30,2025-06-01,Enrolled,53
+STU0213,Student 0213,Morning,Foundation,Hyderabad,0,2025-06-01,Enrolled,53
+STU0214,Student 0214,Weekend,JEE Main,Vijayawada,20,2025-06-01,Dropped Out,42
+STU0215,Student 0215,Morning,Foundation,Nizamabad,0,2025-06-01,Enrolled,53
+STU0216,Student 0216,Weekend,JEE Main,Karimnagar,50,2025-06-01,Enrolled,53
+STU0217,Student 0217,Morning,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0218,Student 0218,Morning,Foundation,Vijayawada,0,2025-06-01,Enrolled,53
+STU0219,Student 0219,Morning,JEE Main,Vijayawada,30,2025-06-01,Dropped Out,37
+STU0220,Student 0220,Morning,JEE Main,Warangal,20,2025-06-01,Enrolled,53
+STU0221,Student 0221,Weekend,JEE Main,Khammam,50,2025-06-01,Dropped Out,40
+STU0222,Student 0222,Evening,JEE Advanced,Warangal,0,2025-06-01,Enrolled,53
+STU0223,Student 0223,Morning,JEE Advanced,Nizamabad,50,2025-06-01,Enrolled,53
+STU0224,Student 0224,Evening,JEE Main,Khammam,0,2025-06-01,Enrolled,53
+STU0225,Student 0225,Evening,JEE Advanced,Nizamabad,0,2025-06-01,Enrolled,53
+STU0226,Student 0226,Weekend,JEE Advanced,Nizamabad,20,2025-06-01,Enrolled,53
+STU0227,Student 0227,Weekend,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0228,Student 0228,Evening,JEE Main,Hyderabad,20,2025-06-01,Enrolled,53
+STU0229,Student 0229,Weekend,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0230,Student 0230,Weekend,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0231,Student 0231,Evening,JEE Main,Nizamabad,30,2025-06-01,Dropped Out,47
+STU0232,Student 0232,Evening,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0233,Student 0233,Morning,JEE Main,Karimnagar,30,2025-06-01,Enrolled,53
+STU0234,Student 0234,Weekend,JEE Main,Hyderabad,30,2025-06-01,Enrolled,53
+STU0235,Student 0235,Weekend,JEE Advanced,Warangal,0,2025-06-01,Enrolled,53
+STU0236,Student 0236,Morning,JEE Main,Karimnagar,50,2025-06-01,Enrolled,53
+STU0237,Student 0237,Weekend,Foundation,Hyderabad,0,2025-06-01,Dropped Out,29
+STU0238,Student 0238,Weekend,Foundation,Hyderabad,10,2025-06-01,Enrolled,53
+STU0239,Student 0239,Morning,JEE Advanced,Hyderabad,0,2025-06-01,Enrolled,53
+STU0240,Student 0240,Evening,Foundation,Warangal,50,2025-06-01,Enrolled,53
+STU0241,Student 0241,Weekend,Foundation,Khammam,20,2025-06-01,Dropped Out,29
+STU0242,Student 0242,Weekend,JEE Main,Nizamabad,20,2025-06-01,Enrolled,53
+STU0243,Student 0243,Morning,JEE Advanced,Khammam,75,2025-06-01,Enrolled,53
+STU0244,Student 0244,Morning,JEE Main,Warangal,10,2025-06-01,Dropped Out,30
+STU0245,Student 0245,Evening,JEE Advanced,Karimnagar,50,2025-06-01,Enrolled,53
+STU0246,Student 0246,Morning,JEE Main,Khammam,30,2025-06-01,Enrolled,53
+STU0247,Student 0247,Morning,JEE Main,Vijayawada,75,2025-06-01,Enrolled,53
+STU0248,Student 0248,Morning,JEE Main,Karimnagar,75,2025-06-01,Enrolled,53
+STU0249,Student 0249,Morning,Foundation,Nizamabad,100,2025-06-01,Enrolled,53
+STU0250,Student 0250,Evening,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0251,Student 0251,Evening,JEE Main,Khammam,50,2025-06-01,Dropped Out,35
+STU0252,Student 0252,Evening,JEE Main,Karimnagar,50,2025-06-01,Enrolled,53
+STU0253,Student 0253,Weekend,JEE Main,Karimnagar,30,2025-06-01,Dropped Out,44
+STU0254,Student 0254,Evening,JEE Advanced,Khammam,0,2025-06-01,Dropped Out,44
+STU0255,Student 0255,Morning,JEE Advanced,Nizamabad,75,2025-06-01,Enrolled,53
+STU0256,Student 0256,Morning,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0257,Student 0257,Morning,JEE Main,Karimnagar,20,2025-06-01,Enrolled,53
+STU0258,Student 0258,Morning,JEE Main,Karimnagar,20,2025-06-01,Enrolled,53
+STU0259,Student 0259,Morning,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0260,Student 0260,Morning,JEE Advanced,Karimnagar,30,2025-06-01,Enrolled,53
+STU0261,Student 0261,Morning,JEE Advanced,Karimnagar,0,2025-06-01,Enrolled,53
+STU0262,Student 0262,Evening,JEE Main,Khammam,30,2025-06-01,Enrolled,53
+STU0263,Student 0263,Evening,JEE Advanced,Karimnagar,50,2025-06-01,Enrolled,53
+STU0264,Student 0264,Weekend,JEE Main,Hyderabad,10,2025-06-01,Enrolled,53
+STU0265,Student 0265,Weekend,JEE Advanced,Khammam,30,2025-06-01,Enrolled,53
+STU0266,Student 0266,Evening,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0267,Student 0267,Morning,JEE Advanced,Warangal,50,2025-06-01,Dropped Out,45
+STU0268,Student 0268,Evening,JEE Main,Nizamabad,75,2025-06-01,Enrolled,53
+STU0269,Student 0269,Morning,Foundation,Vijayawada,0,2025-06-01,Enrolled,53
+STU0270,Student 0270,Evening,JEE Main,Vijayawada,30,2025-06-01,Enrolled,53
+STU0271,Student 0271,Morning,JEE Main,Khammam,20,2025-06-01,Enrolled,53
+STU0272,Student 0272,Evening,JEE Main,Khammam,20,2025-06-01,Enrolled,53
+STU0273,Student 0273,Morning,JEE Main,Karimnagar,30,2025-06-01,Enrolled,53
+STU0274,Student 0274,Evening,JEE Main,Vijayawada,20,2025-06-01,Enrolled,53
+STU0275,Student 0275,Weekend,JEE Advanced,Khammam,30,2025-06-01,Enrolled,53
+STU0276,Student 0276,Weekend,JEE Advanced,Warangal,0,2025-06-01,Dropped Out,40
+STU0277,Student 0277,Evening,JEE Main,Nizamabad,10,2025-06-01,Dropped Out,48
+STU0278,Student 0278,Evening,JEE Advanced,Karimnagar,50,2025-06-01,Enrolled,53
+STU0279,Student 0279,Morning,JEE Advanced,Khammam,0,2025-06-01,Dropped Out,28
+STU0280,Student 0280,Evening,JEE Main,Vijayawada,20,2025-06-01,Enrolled,53
+STU0281,Student 0281,Evening,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0282,Student 0282,Morning,JEE Main,Hyderabad,50,2025-06-01,Dropped Out,30
+STU0283,Student 0283,Morning,JEE Main,Nizamabad,20,2025-06-01,Enrolled,53
+STU0284,Student 0284,Weekend,JEE Advanced,Hyderabad,10,2025-06-01,Enrolled,53
+STU0285,Student 0285,Evening,Foundation,Karimnagar,0,2025-06-01,Enrolled,53
+STU0286,Student 0286,Evening,JEE Advanced,Warangal,10,2025-06-01,Enrolled,53
+STU0287,Student 0287,Evening,JEE Main,Khammam,75,2025-06-01,Enrolled,53
+STU0288,Student 0288,Evening,JEE Advanced,Nizamabad,20,2025-06-01,Enrolled,53
+STU0289,Student 0289,Evening,JEE Advanced,Hyderabad,20,2025-06-01,Enrolled,53
+STU0290,Student 0290,Morning,JEE Main,Khammam,30,2025-06-01,Enrolled,53
+STU0291,Student 0291,Evening,JEE Advanced,Warangal,10,2025-06-01,Enrolled,53
+STU0292,Student 0292,Evening,JEE Main,Karimnagar,10,2025-06-01,Enrolled,53
+STU0293,Student 0293,Morning,JEE Main,Hyderabad,10,2025-06-01,Enrolled,53
+STU0294,Student 0294,Weekend,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0295,Student 0295,Morning,JEE Main,Warangal,30,2025-06-01,Dropped Out,34
+STU0296,Student 0296,Evening,Foundation,Karimnagar,50,2025-06-01,Enrolled,53
+STU0297,Student 0297,Evening,JEE Main,Karimnagar,75,2025-06-01,Dropped Out,40
+STU0298,Student 0298,Evening,JEE Main,Khammam,50,2025-06-01,Enrolled,53
+STU0299,Student 0299,Evening,JEE Main,Hyderabad,20,2025-06-01,Dropped Out,33
+STU0300,Student 0300,Weekend,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0301,Student 0301,Evening,JEE Main,Hyderabad,30,2025-06-01,Dropped Out,46
+STU0302,Student 0302,Evening,JEE Main,Warangal,75,2025-06-01,Enrolled,53
+STU0303,Student 0303,Evening,JEE Advanced,Warangal,30,2025-06-01,Enrolled,53
+STU0304,Student 0304,Morning,JEE Main,Hyderabad,20,2025-06-01,Dropped Out,41
+STU0305,Student 0305,Morning,JEE Advanced,Karimnagar,30,2025-06-01,Dropped Out,42
+STU0306,Student 0306,Evening,JEE Main,Khammam,50,2025-06-01,Dropped Out,30
+STU0307,Student 0307,Morning,JEE Advanced,Nizamabad,75,2025-06-01,Enrolled,53
+STU0308,Student 0308,Morning,JEE Advanced,Khammam,50,2025-06-01,Enrolled,53
+STU0309,Student 0309,Morning,JEE Main,Karimnagar,10,2025-06-01,Enrolled,53
+STU0310,Student 0310,Evening,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0311,Student 0311,Morning,Foundation,Vijayawada,20,2025-06-01,Enrolled,53
+STU0312,Student 0312,Weekend,JEE Main,Nizamabad,10,2025-06-01,Enrolled,53
+STU0313,Student 0313,Evening,JEE Advanced,Hyderabad,75,2025-06-01,Enrolled,53
+STU0314,Student 0314,Evening,JEE Main,Hyderabad,20,2025-06-01,Enrolled,53
+STU0315,Student 0315,Morning,JEE Main,Khammam,20,2025-06-01,Enrolled,53
+STU0316,Student 0316,Evening,JEE Main,Hyderabad,10,2025-06-01,Enrolled,53
+STU0317,Student 0317,Morning,Foundation,Khammam,30,2025-06-01,Dropped Out,46
+STU0318,Student 0318,Evening,JEE Main,Nizamabad,20,2025-06-01,Enrolled,53
+STU0319,Student 0319,Morning,JEE Advanced,Karimnagar,0,2025-06-01,Enrolled,53
+STU0320,Student 0320,Weekend,JEE Advanced,Karimnagar,50,2025-06-01,Enrolled,53
+STU0321,Student 0321,Morning,JEE Main,Hyderabad,10,2025-06-01,Enrolled,53
+STU0322,Student 0322,Evening,JEE Main,Vijayawada,10,2025-06-01,Enrolled,53
+STU0323,Student 0323,Morning,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0324,Student 0324,Evening,JEE Main,Khammam,20,2025-06-01,Enrolled,53
+STU0325,Student 0325,Evening,JEE Advanced,Vijayawada,30,2025-06-01,Enrolled,53
+STU0326,Student 0326,Morning,JEE Main,Khammam,50,2025-06-01,Enrolled,53
+STU0327,Student 0327,Morning,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0328,Student 0328,Morning,JEE Advanced,Hyderabad,100,2025-06-01,Enrolled,53
+STU0329,Student 0329,Morning,JEE Advanced,Karimnagar,30,2025-06-01,Enrolled,53
+STU0330,Student 0330,Weekend,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0331,Student 0331,Evening,JEE Advanced,Karimnagar,0,2025-06-01,Dropped Out,43
+STU0332,Student 0332,Morning,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0333,Student 0333,Weekend,JEE Advanced,Khammam,50,2025-06-01,Enrolled,53
+STU0334,Student 0334,Morning,JEE Main,Karimnagar,0,2025-06-01,Dropped Out,45
+STU0335,Student 0335,Evening,JEE Main,Warangal,20,2025-06-01,Enrolled,53
+STU0336,Student 0336,Evening,JEE Main,Khammam,30,2025-06-01,Enrolled,53
+STU0337,Student 0337,Weekend,JEE Advanced,Khammam,50,2025-06-01,Enrolled,53
+STU0338,Student 0338,Evening,JEE Advanced,Nizamabad,30,2025-06-01,Enrolled,53
+STU0339,Student 0339,Evening,JEE Main,Karimnagar,50,2025-06-01,Dropped Out,44
+STU0340,Student 0340,Weekend,Foundation,Hyderabad,0,2025-06-01,Dropped Out,31
+STU0341,Student 0341,Morning,JEE Advanced,Vijayawada,50,2025-06-01,Enrolled,53
+STU0342,Student 0342,Weekend,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0343,Student 0343,Weekend,JEE Advanced,Karimnagar,0,2025-06-01,Dropped Out,34
+STU0344,Student 0344,Weekend,JEE Main,Nizamabad,100,2025-06-01,Enrolled,53
+STU0345,Student 0345,Morning,Foundation,Warangal,0,2025-06-01,Dropped Out,43
+STU0346,Student 0346,Morning,JEE Main,Khammam,0,2025-06-01,Enrolled,53
+STU0347,Student 0347,Evening,JEE Main,Hyderabad,30,2025-06-01,Enrolled,53
+STU0348,Student 0348,Evening,JEE Main,Hyderabad,10,2025-06-01,Enrolled,53
+STU0349,Student 0349,Evening,JEE Main,Khammam,0,2025-06-01,Dropped Out,29
+STU0350,Student 0350,Weekend,JEE Advanced,Hyderabad,30,2025-06-01,Enrolled,53
+STU0351,Student 0351,Evening,JEE Main,Nizamabad,50,2025-06-01,Enrolled,53
+STU0352,Student 0352,Morning,JEE Main,Nizamabad,50,2025-06-01,Enrolled,53
+STU0353,Student 0353,Evening,JEE Main,Warangal,0,2025-06-01,Dropped Out,41
+STU0354,Student 0354,Morning,Foundation,Hyderabad,20,2025-06-01,Enrolled,53
+STU0355,Student 0355,Morning,JEE Advanced,Warangal,50,2025-06-01,Enrolled,53
+STU0356,Student 0356,Morning,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0357,Student 0357,Weekend,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0358,Student 0358,Evening,JEE Main,Khammam,0,2025-06-01,Enrolled,53
+STU0359,Student 0359,Evening,Foundation,Khammam,20,2025-06-01,Enrolled,53
+STU0360,Student 0360,Morning,JEE Advanced,Nizamabad,0,2025-06-01,Enrolled,53
+STU0361,Student 0361,Evening,JEE Advanced,Nizamabad,30,2025-06-01,Enrolled,53
+STU0362,Student 0362,Weekend,Foundation,Khammam,75,2025-06-01,Enrolled,53
+STU0363,Student 0363,Weekend,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0364,Student 0364,Evening,JEE Advanced,Karimnagar,30,2025-06-01,Enrolled,53
+STU0365,Student 0365,Weekend,JEE Main,Khammam,0,2025-06-01,Enrolled,53
+STU0366,Student 0366,Evening,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0367,Student 0367,Evening,JEE Main,Vijayawada,50,2025-06-01,Enrolled,53
+STU0368,Student 0368,Weekend,JEE Main,Khammam,10,2025-06-01,Enrolled,53
+STU0369,Student 0369,Morning,Foundation,Warangal,75,2025-06-01,Enrolled,53
+STU0370,Student 0370,Morning,JEE Main,Warangal,20,2025-06-01,Enrolled,53
+STU0371,Student 0371,Morning,JEE Advanced,Hyderabad,0,2025-06-01,Dropped Out,32
+STU0372,Student 0372,Evening,JEE Advanced,Warangal,10,2025-06-01,Enrolled,53
+STU0373,Student 0373,Evening,JEE Advanced,Karimnagar,0,2025-06-01,Enrolled,53
+STU0374,Student 0374,Evening,Foundation,Khammam,50,2025-06-01,Dropped Out,30
+STU0375,Student 0375,Evening,JEE Main,Hyderabad,30,2025-06-01,Enrolled,53
+STU0376,Student 0376,Morning,JEE Main,Nizamabad,10,2025-06-01,Enrolled,53
+STU0377,Student 0377,Weekend,JEE Main,Nizamabad,20,2025-06-01,Enrolled,53
+STU0378,Student 0378,Morning,JEE Main,Khammam,30,2025-06-01,Enrolled,53
+STU0379,Student 0379,Weekend,Foundation,Nizamabad,50,2025-06-01,Enrolled,53
+STU0380,Student 0380,Morning,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0381,Student 0381,Evening,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0382,Student 0382,Evening,JEE Main,Khammam,0,2025-06-01,Dropped Out,31
+STU0383,Student 0383,Weekend,JEE Main,Khammam,10,2025-06-01,Enrolled,53
+STU0384,Student 0384,Morning,JEE Advanced,Karimnagar,20,2025-06-01,Enrolled,53
+STU0385,Student 0385,Weekend,JEE Main,Khammam,0,2025-06-01,Enrolled,53
+STU0386,Student 0386,Evening,JEE Advanced,Nizamabad,10,2025-06-01,Enrolled,53
+STU0387,Student 0387,Evening,JEE Advanced,Hyderabad,10,2025-06-01,Enrolled,53
+STU0388,Student 0388,Evening,JEE Advanced,Khammam,0,2025-06-01,Enrolled,53
+STU0389,Student 0389,Morning,JEE Main,Warangal,75,2025-06-01,Enrolled,53
+STU0390,Student 0390,Evening,JEE Advanced,Vijayawada,20,2025-06-01,Enrolled,53
+STU0391,Student 0391,Morning,JEE Main,Warangal,10,2025-06-01,Enrolled,53
+STU0392,Student 0392,Morning,JEE Main,Nizamabad,20,2025-06-01,Enrolled,53
+STU0393,Student 0393,Evening,JEE Advanced,Hyderabad,10,2025-06-01,Enrolled,53
+STU0394,Student 0394,Evening,JEE Advanced,Karimnagar,50,2025-06-01,Enrolled,53
+STU0395,Student 0395,Morning,JEE Main,Khammam,20,2025-06-01,Enrolled,53
+STU0396,Student 0396,Morning,Foundation,Nizamabad,20,2025-06-01,Enrolled,53
+STU0397,Student 0397,Morning,JEE Main,Warangal,75,2025-06-01,Enrolled,53
+STU0398,Student 0398,Morning,JEE Advanced,Khammam,50,2025-06-01,Enrolled,53
+STU0399,Student 0399,Evening,Foundation,Vijayawada,50,2025-06-01,Enrolled,53
+STU0400,Student 0400,Morning,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0401,Student 0401,Weekend,JEE Advanced,Karimnagar,0,2025-06-01,Enrolled,53
+STU0402,Student 0402,Morning,JEE Advanced,Hyderabad,30,2025-06-01,Dropped Out,41
+STU0403,Student 0403,Morning,JEE Advanced,Hyderabad,20,2025-06-01,Enrolled,53
+STU0404,Student 0404,Weekend,JEE Advanced,Warangal,30,2025-06-01,Enrolled,53
+STU0405,Student 0405,Morning,JEE Advanced,Khammam,50,2025-06-01,Enrolled,53
+STU0406,Student 0406,Evening,JEE Main,Khammam,0,2025-06-01,Enrolled,53
+STU0407,Student 0407,Weekend,JEE Advanced,Vijayawada,0,2025-06-01,Enrolled,53
+STU0408,Student 0408,Weekend,JEE Main,Khammam,20,2025-06-01,Enrolled,53
+STU0409,Student 0409,Evening,Foundation,Hyderabad,0,2025-06-01,Enrolled,53
+STU0410,Student 0410,Morning,JEE Main,Khammam,30,2025-06-01,Enrolled,53
+STU0411,Student 0411,Evening,JEE Main,Warangal,30,2025-06-01,Enrolled,53
+STU0412,Student 0412,Weekend,Foundation,Hyderabad,20,2025-06-01,Enrolled,53
+STU0413,Student 0413,Weekend,JEE Main,Nizamabad,30,2025-06-01,Dropped Out,40
+STU0414,Student 0414,Morning,JEE Main,Vijayawada,20,2025-06-01,Enrolled,53
+STU0415,Student 0415,Morning,JEE Advanced,Warangal,30,2025-06-01,Enrolled,53
+STU0416,Student 0416,Morning,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0417,Student 0417,Morning,JEE Main,Warangal,30,2025-06-01,Enrolled,53
+STU0418,Student 0418,Evening,JEE Main,Nizamabad,30,2025-06-01,Enrolled,53
+STU0419,Student 0419,Morning,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0420,Student 0420,Morning,JEE Main,Hyderabad,20,2025-06-01,Enrolled,53
+STU0421,Student 0421,Morning,JEE Main,Warangal,50,2025-06-01,Enrolled,53
+STU0422,Student 0422,Evening,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0423,Student 0423,Morning,JEE Main,Warangal,30,2025-06-01,Enrolled,53
+STU0424,Student 0424,Evening,JEE Main,Hyderabad,75,2025-06-01,Enrolled,53
+STU0425,Student 0425,Morning,JEE Advanced,Nizamabad,50,2025-06-01,Enrolled,53
+STU0426,Student 0426,Weekend,JEE Advanced,Vijayawada,10,2025-06-01,Enrolled,53
+STU0427,Student 0427,Morning,JEE Main,Vijayawada,30,2025-06-01,Enrolled,53
+STU0428,Student 0428,Evening,JEE Main,Warangal,100,2025-06-01,Enrolled,53
+STU0429,Student 0429,Morning,Foundation,Hyderabad,20,2025-06-01,Enrolled,53
+STU0430,Student 0430,Morning,JEE Advanced,Hyderabad,0,2025-06-01,Enrolled,53
+STU0431,Student 0431,Morning,JEE Main,Nizamabad,0,2025-06-01,Dropped Out,28
+STU0432,Student 0432,Morning,JEE Main,Hyderabad,50,2025-06-01,Dropped Out,29
+STU0433,Student 0433,Morning,JEE Main,Warangal,10,2025-06-01,Enrolled,53
+STU0434,Student 0434,Evening,JEE Advanced,Khammam,0,2025-06-01,Enrolled,53
+STU0435,Student 0435,Evening,Foundation,Vijayawada,10,2025-06-01,Enrolled,53
+STU0436,Student 0436,Morning,Foundation,Nizamabad,50,2025-06-01,Enrolled,53
+STU0437,Student 0437,Evening,JEE Main,Vijayawada,20,2025-06-01,Enrolled,53
+STU0438,Student 0438,Evening,JEE Main,Khammam,50,2025-06-01,Dropped Out,39
+STU0439,Student 0439,Morning,JEE Main,Nizamabad,30,2025-06-01,Enrolled,53
+STU0440,Student 0440,Morning,JEE Main,Vijayawada,100,2025-06-01,Enrolled,53
+STU0441,Student 0441,Morning,JEE Main,Nizamabad,50,2025-06-01,Enrolled,53
+STU0442,Student 0442,Morning,JEE Advanced,Vijayawada,0,2025-06-01,Enrolled,53
+STU0443,Student 0443,Evening,JEE Main,Khammam,30,2025-06-01,Enrolled,53
+STU0444,Student 0444,Weekend,Foundation,Vijayawada,0,2025-06-01,Enrolled,53
+STU0445,Student 0445,Weekend,JEE Main,Khammam,100,2025-06-01,Enrolled,53
+STU0446,Student 0446,Weekend,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0447,Student 0447,Evening,Foundation,Karimnagar,30,2025-06-01,Enrolled,53
+STU0448,Student 0448,Morning,JEE Advanced,Vijayawada,50,2025-06-01,Dropped Out,51
+STU0449,Student 0449,Morning,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0450,Student 0450,Morning,JEE Advanced,Nizamabad,50,2025-06-01,Enrolled,53
+STU0451,Student 0451,Morning,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0452,Student 0452,Morning,JEE Main,Nizamabad,10,2025-06-01,Enrolled,53
+STU0453,Student 0453,Evening,JEE Main,Hyderabad,20,2025-06-01,Enrolled,53
+STU0454,Student 0454,Morning,JEE Main,Khammam,10,2025-06-01,Enrolled,53
+STU0455,Student 0455,Morning,JEE Advanced,Khammam,20,2025-06-01,Enrolled,53
+STU0456,Student 0456,Evening,JEE Main,Warangal,75,2025-06-01,Dropped Out,44
+STU0457,Student 0457,Morning,JEE Advanced,Khammam,10,2025-06-01,Enrolled,53
+STU0458,Student 0458,Weekend,JEE Advanced,Karimnagar,20,2025-06-01,Enrolled,53
+STU0459,Student 0459,Morning,JEE Main,Warangal,50,2025-06-01,Enrolled,53
+STU0460,Student 0460,Evening,JEE Main,Warangal,50,2025-06-01,Enrolled,53
+STU0461,Student 0461,Morning,JEE Main,Vijayawada,0,2025-06-01,Dropped Out,41
+STU0462,Student 0462,Evening,JEE Advanced,Hyderabad,75,2025-06-01,Enrolled,53
+STU0463,Student 0463,Morning,JEE Advanced,Nizamabad,0,2025-06-01,Enrolled,53
+STU0464,Student 0464,Morning,JEE Advanced,Nizamabad,20,2025-06-01,Enrolled,53
+STU0465,Student 0465,Evening,JEE Main,Nizamabad,20,2025-06-01,Enrolled,53
+STU0466,Student 0466,Morning,JEE Main,Karimnagar,50,2025-06-01,Enrolled,53
+STU0467,Student 0467,Morning,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0468,Student 0468,Weekend,JEE Main,Nizamabad,0,2025-06-01,Dropped Out,36
+STU0469,Student 0469,Morning,JEE Advanced,Khammam,50,2025-06-01,Dropped Out,51
+STU0470,Student 0470,Evening,JEE Main,Hyderabad,0,2025-06-01,Dropped Out,30
+STU0471,Student 0471,Evening,JEE Main,Vijayawada,20,2025-06-01,Enrolled,53
+STU0472,Student 0472,Morning,JEE Main,Khammam,30,2025-06-01,Enrolled,53
+STU0473,Student 0473,Evening,JEE Main,Khammam,30,2025-06-01,Enrolled,53
+STU0474,Student 0474,Morning,JEE Advanced,Khammam,0,2025-06-01,Enrolled,53
+STU0475,Student 0475,Evening,JEE Main,Warangal,10,2025-06-01,Enrolled,53
+STU0476,Student 0476,Morning,Foundation,Vijayawada,75,2025-06-01,Enrolled,53
+STU0477,Student 0477,Morning,JEE Advanced,Hyderabad,10,2025-06-01,Enrolled,53
+STU0478,Student 0478,Morning,Foundation,Khammam,0,2025-06-01,Enrolled,53
+STU0479,Student 0479,Weekend,JEE Advanced,Karimnagar,0,2025-06-01,Enrolled,53
+STU0480,Student 0480,Weekend,JEE Advanced,Warangal,10,2025-06-01,Enrolled,53
+STU0481,Student 0481,Weekend,JEE Advanced,Hyderabad,100,2025-06-01,Enrolled,53
+STU0482,Student 0482,Evening,JEE Main,Nizamabad,10,2025-06-01,Enrolled,53
+STU0483,Student 0483,Evening,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0484,Student 0484,Evening,JEE Advanced,Khammam,20,2025-06-01,Enrolled,53
+STU0485,Student 0485,Weekend,JEE Main,Khammam,0,2025-06-01,Enrolled,53
+STU0486,Student 0486,Evening,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0487,Student 0487,Morning,Foundation,Nizamabad,100,2025-06-01,Enrolled,53
+STU0488,Student 0488,Evening,JEE Main,Nizamabad,30,2025-06-01,Enrolled,53
+STU0489,Student 0489,Evening,JEE Main,Khammam,0,2025-06-01,Dropped Out,31
+STU0490,Student 0490,Morning,JEE Advanced,Vijayawada,10,2025-06-01,Enrolled,53
+STU0491,Student 0491,Morning,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0492,Student 0492,Morning,Foundation,Nizamabad,0,2025-06-01,Enrolled,53
+STU0493,Student 0493,Weekend,JEE Main,Hyderabad,20,2025-06-01,Enrolled,53
+STU0494,Student 0494,Morning,Foundation,Nizamabad,20,2025-06-01,Dropped Out,46
+STU0495,Student 0495,Weekend,JEE Advanced,Vijayawada,30,2025-06-01,Enrolled,53
+STU0496,Student 0496,Evening,JEE Main,Hyderabad,50,2025-06-01,Enrolled,53
+STU0497,Student 0497,Weekend,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0498,Student 0498,Morning,JEE Main,Hyderabad,75,2025-06-01,Enrolled,53
+STU0499,Student 0499,Weekend,JEE Main,Khammam,20,2025-06-01,Dropped Out,33
+STU0500,Student 0500,Evening,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0501,Student 0501,Morning,Foundation,Hyderabad,50,2025-06-01,Enrolled,53
+STU0502,Student 0502,Morning,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0503,Student 0503,Morning,JEE Advanced,Karimnagar,20,2025-06-01,Enrolled,53
+STU0504,Student 0504,Morning,JEE Main,Karimnagar,30,2025-06-01,Enrolled,53
+STU0505,Student 0505,Evening,Foundation,Karimnagar,0,2025-06-01,Dropped Out,51
+STU0506,Student 0506,Weekend,JEE Main,Khammam,50,2025-06-01,Enrolled,53
+STU0507,Student 0507,Evening,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0508,Student 0508,Evening,JEE Advanced,Karimnagar,50,2025-06-01,Enrolled,53
+STU0509,Student 0509,Evening,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0510,Student 0510,Weekend,JEE Advanced,Vijayawada,0,2025-06-01,Enrolled,53
+STU0511,Student 0511,Weekend,JEE Main,Khammam,10,2025-06-01,Enrolled,53
+STU0512,Student 0512,Morning,JEE Main,Vijayawada,50,2025-06-01,Dropped Out,51
+STU0513,Student 0513,Weekend,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0514,Student 0514,Morning,JEE Advanced,Karimnagar,50,2025-06-01,Enrolled,53
+STU0515,Student 0515,Weekend,JEE Main,Nizamabad,0,2025-06-01,Dropped Out,39
+STU0516,Student 0516,Weekend,JEE Main,Nizamabad,20,2025-06-01,Enrolled,53
+STU0517,Student 0517,Evening,JEE Main,Nizamabad,10,2025-06-01,Enrolled,53
+STU0518,Student 0518,Morning,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0519,Student 0519,Evening,JEE Main,Karimnagar,75,2025-06-01,Enrolled,53
+STU0520,Student 0520,Morning,Foundation,Karimnagar,10,2025-06-01,Enrolled,53
+STU0521,Student 0521,Weekend,JEE Main,Vijayawada,30,2025-06-01,Enrolled,53
+STU0522,Student 0522,Morning,JEE Advanced,Nizamabad,20,2025-06-01,Dropped Out,29
+STU0523,Student 0523,Evening,JEE Main,Khammam,20,2025-06-01,Dropped Out,51
+STU0524,Student 0524,Weekend,JEE Main,Nizamabad,30,2025-06-01,Enrolled,53
+STU0525,Student 0525,Morning,JEE Main,Nizamabad,50,2025-06-01,Enrolled,53
+STU0526,Student 0526,Morning,JEE Main,Nizamabad,30,2025-06-01,Dropped Out,28
+STU0527,Student 0527,Evening,JEE Main,Vijayawada,20,2025-06-01,Enrolled,53
+STU0528,Student 0528,Evening,JEE Main,Hyderabad,30,2025-06-01,Enrolled,53
+STU0529,Student 0529,Morning,JEE Main,Vijayawada,30,2025-06-01,Enrolled,53
+STU0530,Student 0530,Morning,Foundation,Nizamabad,10,2025-06-01,Enrolled,53
+STU0531,Student 0531,Evening,JEE Main,Nizamabad,30,2025-06-01,Enrolled,53
+STU0532,Student 0532,Evening,JEE Main,Karimnagar,10,2025-06-01,Enrolled,53
+STU0533,Student 0533,Evening,JEE Main,Nizamabad,50,2025-06-01,Enrolled,53
+STU0534,Student 0534,Morning,JEE Main,Hyderabad,75,2025-06-01,Dropped Out,51
+STU0535,Student 0535,Evening,JEE Advanced,Karimnagar,75,2025-06-01,Enrolled,53
+STU0536,Student 0536,Morning,JEE Main,Nizamabad,50,2025-06-01,Dropped Out,41
+STU0537,Student 0537,Morning,JEE Advanced,Karimnagar,30,2025-06-01,Enrolled,53
+STU0538,Student 0538,Evening,JEE Main,Nizamabad,30,2025-06-01,Dropped Out,43
+STU0539,Student 0539,Morning,JEE Main,Vijayawada,0,2025-06-01,Dropped Out,38
+STU0540,Student 0540,Evening,Foundation,Karimnagar,20,2025-06-01,Dropped Out,35
+STU0541,Student 0541,Weekend,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0542,Student 0542,Evening,JEE Advanced,Nizamabad,0,2025-06-01,Enrolled,53
+STU0543,Student 0543,Evening,JEE Main,Warangal,75,2025-06-01,Enrolled,53
+STU0544,Student 0544,Morning,Foundation,Warangal,50,2025-06-01,Enrolled,53
+STU0545,Student 0545,Morning,JEE Main,Vijayawada,20,2025-06-01,Enrolled,53
+STU0546,Student 0546,Morning,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0547,Student 0547,Weekend,JEE Advanced,Vijayawada,30,2025-06-01,Enrolled,53
+STU0548,Student 0548,Weekend,JEE Main,Vijayawada,10,2025-06-01,Enrolled,53
+STU0549,Student 0549,Morning,JEE Main,Warangal,50,2025-06-01,Enrolled,53
+STU0550,Student 0550,Morning,Foundation,Vijayawada,100,2025-06-01,Enrolled,53
+STU0551,Student 0551,Morning,JEE Advanced,Karimnagar,10,2025-06-01,Enrolled,53
+STU0552,Student 0552,Evening,JEE Advanced,Nizamabad,0,2025-06-01,Dropped Out,28
+STU0553,Student 0553,Evening,JEE Advanced,Warangal,0,2025-06-01,Enrolled,53
+STU0554,Student 0554,Evening,JEE Advanced,Khammam,0,2025-06-01,Enrolled,53
+STU0555,Student 0555,Weekend,Foundation,Vijayawada,10,2025-06-01,Enrolled,53
+STU0556,Student 0556,Morning,JEE Advanced,Nizamabad,0,2025-06-01,Enrolled,53
+STU0557,Student 0557,Evening,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0558,Student 0558,Evening,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0559,Student 0559,Morning,JEE Advanced,Vijayawada,0,2025-06-01,Enrolled,53
+STU0560,Student 0560,Weekend,JEE Advanced,Vijayawada,30,2025-06-01,Dropped Out,43
+STU0561,Student 0561,Morning,JEE Main,Vijayawada,0,2025-06-01,Dropped Out,33
+STU0562,Student 0562,Evening,JEE Main,Hyderabad,50,2025-06-01,Enrolled,53
+STU0563,Student 0563,Evening,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0564,Student 0564,Weekend,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0565,Student 0565,Evening,JEE Advanced,Nizamabad,0,2025-06-01,Enrolled,53
+STU0566,Student 0566,Morning,JEE Main,Warangal,30,2025-06-01,Enrolled,53
+STU0567,Student 0567,Weekend,JEE Advanced,Vijayawada,0,2025-06-01,Enrolled,53
+STU0568,Student 0568,Weekend,JEE Advanced,Karimnagar,20,2025-06-01,Enrolled,53
+STU0569,Student 0569,Evening,Foundation,Karimnagar,0,2025-06-01,Enrolled,53
+STU0570,Student 0570,Weekend,JEE Main,Nizamabad,100,2025-06-01,Enrolled,53
+STU0571,Student 0571,Morning,Foundation,Vijayawada,0,2025-06-01,Enrolled,53
+STU0572,Student 0572,Evening,JEE Advanced,Nizamabad,10,2025-06-01,Enrolled,53
+STU0573,Student 0573,Weekend,JEE Advanced,Khammam,50,2025-06-01,Enrolled,53
+STU0574,Student 0574,Morning,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0575,Student 0575,Evening,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0576,Student 0576,Weekend,JEE Advanced,Warangal,50,2025-06-01,Enrolled,53
+STU0577,Student 0577,Weekend,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0578,Student 0578,Weekend,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0579,Student 0579,Morning,JEE Advanced,Karimnagar,10,2025-06-01,Enrolled,53
+STU0580,Student 0580,Weekend,JEE Advanced,Karimnagar,0,2025-06-01,Enrolled,53
+STU0581,Student 0581,Morning,JEE Main,Warangal,75,2025-06-01,Enrolled,53
+STU0582,Student 0582,Evening,JEE Main,Hyderabad,30,2025-06-01,Enrolled,53
+STU0583,Student 0583,Evening,JEE Main,Khammam,20,2025-06-01,Enrolled,53
+STU0584,Student 0584,Weekend,Foundation,Khammam,0,2025-06-01,Enrolled,53
+STU0585,Student 0585,Weekend,Foundation,Khammam,30,2025-06-01,Enrolled,53
+STU0586,Student 0586,Evening,JEE Main,Karimnagar,30,2025-06-01,Dropped Out,50
+STU0587,Student 0587,Evening,JEE Main,Khammam,0,2025-06-01,Enrolled,53
+STU0588,Student 0588,Evening,JEE Main,Vijayawada,50,2025-06-01,Enrolled,53
+STU0589,Student 0589,Evening,JEE Main,Hyderabad,20,2025-06-01,Enrolled,53
+STU0590,Student 0590,Evening,Foundation,Warangal,50,2025-06-01,Enrolled,53
+STU0591,Student 0591,Morning,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0592,Student 0592,Evening,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0593,Student 0593,Weekend,JEE Main,Khammam,30,2025-06-01,Enrolled,53
+STU0594,Student 0594,Evening,JEE Main,Warangal,50,2025-06-01,Enrolled,53
+STU0595,Student 0595,Weekend,JEE Advanced,Karimnagar,10,2025-06-01,Dropped Out,37
+STU0596,Student 0596,Morning,JEE Advanced,Warangal,0,2025-06-01,Enrolled,53
+STU0597,Student 0597,Evening,JEE Advanced,Karimnagar,50,2025-06-01,Enrolled,53
+STU0598,Student 0598,Morning,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0599,Student 0599,Morning,Foundation,Hyderabad,10,2025-06-01,Enrolled,53
+STU0600,Student 0600,Evening,JEE Main,Vijayawada,30,2025-06-01,Dropped Out,40
+STU0601,Student 0601,Morning,JEE Advanced,Hyderabad,0,2025-06-01,Enrolled,53
+STU0602,Student 0602,Morning,Foundation,Khammam,0,2025-06-01,Enrolled,53
+STU0603,Student 0603,Evening,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0604,Student 0604,Evening,Foundation,Khammam,75,2025-06-01,Enrolled,53
+STU0605,Student 0605,Evening,JEE Main,Khammam,10,2025-06-01,Enrolled,53
+STU0606,Student 0606,Morning,JEE Advanced,Warangal,30,2025-06-01,Enrolled,53
+STU0607,Student 0607,Evening,JEE Main,Nizamabad,100,2025-06-01,Enrolled,53
+STU0608,Student 0608,Evening,JEE Main,Hyderabad,30,2025-06-01,Enrolled,53
+STU0609,Student 0609,Evening,JEE Main,Khammam,20,2025-06-01,Enrolled,53
+STU0610,Student 0610,Evening,JEE Main,Nizamabad,20,2025-06-01,Enrolled,53
+STU0611,Student 0611,Morning,JEE Main,Nizamabad,10,2025-06-01,Enrolled,53
+STU0612,Student 0612,Weekend,JEE Main,Khammam,20,2025-06-01,Enrolled,53
+STU0613,Student 0613,Morning,JEE Advanced,Khammam,75,2025-06-01,Enrolled,53
+STU0614,Student 0614,Evening,JEE Main,Khammam,50,2025-06-01,Dropped Out,30
+STU0615,Student 0615,Morning,JEE Main,Hyderabad,10,2025-06-01,Enrolled,53
+STU0616,Student 0616,Evening,Foundation,Hyderabad,10,2025-06-01,Enrolled,53
+STU0617,Student 0617,Morning,Foundation,Khammam,50,2025-06-01,Enrolled,53
+STU0618,Student 0618,Weekend,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0619,Student 0619,Morning,JEE Main,Vijayawada,50,2025-06-01,Enrolled,53
+STU0620,Student 0620,Evening,JEE Advanced,Hyderabad,0,2025-06-01,Enrolled,53
+STU0621,Student 0621,Morning,JEE Advanced,Karimnagar,30,2025-06-01,Enrolled,53
+STU0622,Student 0622,Morning,JEE Main,Nizamabad,50,2025-06-01,Enrolled,53
+STU0623,Student 0623,Evening,JEE Advanced,Khammam,20,2025-06-01,Dropped Out,42
+STU0624,Student 0624,Evening,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0625,Student 0625,Evening,JEE Main,Karimnagar,50,2025-06-01,Enrolled,53
+STU0626,Student 0626,Weekend,JEE Advanced,Karimnagar,10,2025-06-01,Enrolled,53
+STU0627,Student 0627,Evening,JEE Advanced,Vijayawada,10,2025-06-01,Enrolled,53
+STU0628,Student 0628,Weekend,JEE Advanced,Karimnagar,20,2025-06-01,Enrolled,53
+STU0629,Student 0629,Morning,JEE Main,Khammam,10,2025-06-01,Enrolled,53
+STU0630,Student 0630,Weekend,JEE Main,Warangal,30,2025-06-01,Enrolled,53
+STU0631,Student 0631,Evening,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0632,Student 0632,Evening,JEE Main,Karimnagar,10,2025-06-01,Enrolled,53
+STU0633,Student 0633,Weekend,JEE Main,Karimnagar,50,2025-06-01,Enrolled,53
+STU0634,Student 0634,Evening,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0635,Student 0635,Weekend,JEE Main,Warangal,20,2025-06-01,Enrolled,53
+STU0636,Student 0636,Evening,JEE Advanced,Karimnagar,30,2025-06-01,Enrolled,53
+STU0637,Student 0637,Morning,JEE Main,Nizamabad,50,2025-06-01,Enrolled,53
+STU0638,Student 0638,Evening,JEE Main,Nizamabad,20,2025-06-01,Enrolled,53
+STU0639,Student 0639,Evening,JEE Advanced,Khammam,50,2025-06-01,Enrolled,53
+STU0640,Student 0640,Weekend,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0641,Student 0641,Weekend,Foundation,Karimnagar,10,2025-06-01,Enrolled,53
+STU0642,Student 0642,Morning,JEE Main,Warangal,75,2025-06-01,Enrolled,53
+STU0643,Student 0643,Morning,JEE Main,Vijayawada,50,2025-06-01,Enrolled,53
+STU0644,Student 0644,Morning,Foundation,Nizamabad,20,2025-06-01,Enrolled,53
+STU0645,Student 0645,Evening,JEE Advanced,Vijayawada,20,2025-06-01,Enrolled,53
+STU0646,Student 0646,Morning,JEE Advanced,Nizamabad,20,2025-06-01,Enrolled,53
+STU0647,Student 0647,Evening,JEE Advanced,Hyderabad,0,2025-06-01,Enrolled,53
+STU0648,Student 0648,Evening,JEE Main,Hyderabad,50,2025-06-01,Enrolled,53
+STU0649,Student 0649,Weekend,JEE Advanced,Warangal,50,2025-06-01,Enrolled,53
+STU0650,Student 0650,Morning,Foundation,Warangal,20,2025-06-01,Enrolled,53
+STU0651,Student 0651,Evening,Foundation,Karimnagar,0,2025-06-01,Enrolled,53
+STU0652,Student 0652,Morning,JEE Main,Karimnagar,10,2025-06-01,Enrolled,53
+STU0653,Student 0653,Weekend,JEE Main,Karimnagar,0,2025-06-01,Dropped Out,41
+STU0654,Student 0654,Morning,JEE Advanced,Warangal,30,2025-06-01,Enrolled,53
+STU0655,Student 0655,Morning,JEE Main,Karimnagar,20,2025-06-01,Enrolled,53
+STU0656,Student 0656,Morning,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0657,Student 0657,Weekend,JEE Main,Vijayawada,30,2025-06-01,Enrolled,53
+STU0658,Student 0658,Morning,JEE Main,Hyderabad,100,2025-06-01,Enrolled,53
+STU0659,Student 0659,Evening,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0660,Student 0660,Evening,JEE Main,Hyderabad,20,2025-06-01,Enrolled,53
+STU0661,Student 0661,Weekend,JEE Main,Hyderabad,20,2025-06-01,Enrolled,53
+STU0662,Student 0662,Morning,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0663,Student 0663,Morning,Foundation,Karimnagar,20,2025-06-01,Enrolled,53
+STU0664,Student 0664,Evening,JEE Main,Karimnagar,30,2025-06-01,Enrolled,53
+STU0665,Student 0665,Morning,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0666,Student 0666,Evening,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0667,Student 0667,Morning,JEE Main,Hyderabad,50,2025-06-01,Dropped Out,41
+STU0668,Student 0668,Evening,Foundation,Nizamabad,10,2025-06-01,Enrolled,53
+STU0669,Student 0669,Morning,Foundation,Khammam,30,2025-06-01,Dropped Out,35
+STU0670,Student 0670,Evening,JEE Main,Warangal,30,2025-06-01,Enrolled,53
+STU0671,Student 0671,Morning,JEE Main,Warangal,50,2025-06-01,Enrolled,53
+STU0672,Student 0672,Evening,JEE Main,Warangal,30,2025-06-01,Enrolled,53
+STU0673,Student 0673,Morning,JEE Main,Warangal,50,2025-06-01,Enrolled,53
+STU0674,Student 0674,Weekend,JEE Main,Warangal,30,2025-06-01,Dropped Out,49
+STU0675,Student 0675,Evening,JEE Main,Vijayawada,10,2025-06-01,Enrolled,53
+STU0676,Student 0676,Morning,JEE Main,Nizamabad,10,2025-06-01,Enrolled,53
+STU0677,Student 0677,Morning,JEE Advanced,Nizamabad,10,2025-06-01,Enrolled,53
+STU0678,Student 0678,Morning,JEE Main,Khammam,10,2025-06-01,Enrolled,53
+STU0679,Student 0679,Morning,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0680,Student 0680,Morning,JEE Main,Vijayawada,10,2025-06-01,Enrolled,53
+STU0681,Student 0681,Weekend,JEE Main,Vijayawada,10,2025-06-01,Enrolled,53
+STU0682,Student 0682,Evening,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0683,Student 0683,Morning,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0684,Student 0684,Evening,JEE Main,Warangal,50,2025-06-01,Enrolled,53
+STU0685,Student 0685,Morning,JEE Main,Vijayawada,20,2025-06-01,Enrolled,53
+STU0686,Student 0686,Weekend,JEE Advanced,Hyderabad,50,2025-06-01,Dropped Out,51
+STU0687,Student 0687,Morning,Foundation,Nizamabad,20,2025-06-01,Enrolled,53
+STU0688,Student 0688,Evening,JEE Main,Khammam,50,2025-06-01,Enrolled,53
+STU0689,Student 0689,Weekend,JEE Main,Khammam,50,2025-06-01,Enrolled,53
+STU0690,Student 0690,Morning,JEE Advanced,Hyderabad,0,2025-06-01,Enrolled,53
+STU0691,Student 0691,Morning,JEE Advanced,Hyderabad,100,2025-06-01,Enrolled,53
+STU0692,Student 0692,Morning,JEE Main,Khammam,0,2025-06-01,Dropped Out,31
+STU0693,Student 0693,Weekend,JEE Main,Khammam,20,2025-06-01,Enrolled,53
+STU0694,Student 0694,Evening,JEE Main,Karimnagar,50,2025-06-01,Enrolled,53
+STU0695,Student 0695,Evening,JEE Advanced,Warangal,10,2025-06-01,Enrolled,53
+STU0696,Student 0696,Weekend,JEE Main,Karimnagar,20,2025-06-01,Dropped Out,52
+STU0697,Student 0697,Weekend,JEE Main,Karimnagar,10,2025-06-01,Enrolled,53
+STU0698,Student 0698,Evening,JEE Main,Khammam,0,2025-06-01,Enrolled,53
+STU0699,Student 0699,Evening,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0700,Student 0700,Evening,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0701,Student 0701,Morning,JEE Advanced,Nizamabad,0,2025-06-01,Enrolled,53
+STU0702,Student 0702,Weekend,JEE Main,Nizamabad,30,2025-06-01,Enrolled,53
+STU0703,Student 0703,Morning,JEE Main,Warangal,20,2025-06-01,Enrolled,53
+STU0704,Student 0704,Morning,JEE Main,Hyderabad,20,2025-06-01,Enrolled,53
+STU0705,Student 0705,Weekend,JEE Advanced,Hyderabad,30,2025-06-01,Dropped Out,46
+STU0706,Student 0706,Morning,JEE Main,Khammam,0,2025-06-01,Enrolled,53
+STU0707,Student 0707,Morning,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0708,Student 0708,Morning,JEE Main,Karimnagar,50,2025-06-01,Enrolled,53
+STU0709,Student 0709,Evening,JEE Advanced,Khammam,75,2025-06-01,Dropped Out,39
+STU0710,Student 0710,Weekend,JEE Advanced,Hyderabad,10,2025-06-01,Enrolled,53
+STU0711,Student 0711,Morning,Foundation,Warangal,0,2025-06-01,Enrolled,53
+STU0712,Student 0712,Morning,JEE Advanced,Nizamabad,50,2025-06-01,Enrolled,53
+STU0713,Student 0713,Evening,JEE Main,Karimnagar,50,2025-06-01,Enrolled,53
+STU0714,Student 0714,Weekend,JEE Main,Hyderabad,10,2025-06-01,Enrolled,53
+STU0715,Student 0715,Morning,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0716,Student 0716,Weekend,JEE Advanced,Hyderabad,0,2025-06-01,Enrolled,53
+STU0717,Student 0717,Weekend,JEE Advanced,Nizamabad,20,2025-06-01,Enrolled,53
+STU0718,Student 0718,Morning,JEE Main,Nizamabad,75,2025-06-01,Dropped Out,50
+STU0719,Student 0719,Weekend,Foundation,Nizamabad,30,2025-06-01,Enrolled,53
+STU0720,Student 0720,Evening,JEE Main,Vijayawada,10,2025-06-01,Dropped Out,49
+STU0721,Student 0721,Evening,JEE Main,Warangal,30,2025-06-01,Enrolled,53
+STU0722,Student 0722,Evening,JEE Main,Khammam,50,2025-06-01,Enrolled,53
+STU0723,Student 0723,Weekend,Foundation,Karimnagar,20,2025-06-01,Enrolled,53
+STU0724,Student 0724,Weekend,Foundation,Karimnagar,50,2025-06-01,Enrolled,53
+STU0725,Student 0725,Weekend,JEE Main,Hyderabad,10,2025-06-01,Enrolled,53
+STU0726,Student 0726,Weekend,Foundation,Karimnagar,10,2025-06-01,Enrolled,53
+STU0727,Student 0727,Evening,Foundation,Karimnagar,20,2025-06-01,Enrolled,53
+STU0728,Student 0728,Weekend,JEE Advanced,Warangal,20,2025-06-01,Enrolled,53
+STU0729,Student 0729,Weekend,Foundation,Nizamabad,100,2025-06-01,Dropped Out,46
+STU0730,Student 0730,Morning,JEE Main,Hyderabad,20,2025-06-01,Enrolled,53
+STU0731,Student 0731,Morning,JEE Advanced,Nizamabad,10,2025-06-01,Enrolled,53
+STU0732,Student 0732,Evening,JEE Advanced,Khammam,10,2025-06-01,Enrolled,53
+STU0733,Student 0733,Weekend,JEE Advanced,Karimnagar,20,2025-06-01,Enrolled,53
+STU0734,Student 0734,Morning,JEE Main,Hyderabad,10,2025-06-01,Enrolled,53
+STU0735,Student 0735,Evening,JEE Advanced,Karimnagar,30,2025-06-01,Dropped Out,41
+STU0736,Student 0736,Morning,Foundation,Karimnagar,10,2025-06-01,Enrolled,53
+STU0737,Student 0737,Morning,JEE Main,Karimnagar,10,2025-06-01,Dropped Out,41
+STU0738,Student 0738,Evening,Foundation,Warangal,30,2025-06-01,Enrolled,53
+STU0739,Student 0739,Morning,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0740,Student 0740,Weekend,JEE Main,Warangal,30,2025-06-01,Dropped Out,35
+STU0741,Student 0741,Morning,JEE Main,Karimnagar,20,2025-06-01,Enrolled,53
+STU0742,Student 0742,Weekend,JEE Advanced,Karimnagar,20,2025-06-01,Enrolled,53
+STU0743,Student 0743,Morning,JEE Advanced,Karimnagar,30,2025-06-01,Enrolled,53
+STU0744,Student 0744,Weekend,JEE Main,Nizamabad,50,2025-06-01,Enrolled,53
+STU0745,Student 0745,Evening,JEE Advanced,Khammam,50,2025-06-01,Enrolled,53
+STU0746,Student 0746,Morning,JEE Main,Nizamabad,10,2025-06-01,Enrolled,53
+STU0747,Student 0747,Morning,JEE Main,Nizamabad,10,2025-06-01,Dropped Out,45
+STU0748,Student 0748,Morning,Foundation,Khammam,30,2025-06-01,Enrolled,53
+STU0749,Student 0749,Evening,JEE Advanced,Warangal,20,2025-06-01,Enrolled,53
+STU0750,Student 0750,Weekend,JEE Advanced,Warangal,30,2025-06-01,Enrolled,53
+STU0751,Student 0751,Evening,JEE Advanced,Karimnagar,20,2025-06-01,Enrolled,53
+STU0752,Student 0752,Evening,Foundation,Vijayawada,50,2025-06-01,Enrolled,53
+STU0753,Student 0753,Evening,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0754,Student 0754,Evening,JEE Main,Hyderabad,20,2025-06-01,Enrolled,53
+STU0755,Student 0755,Evening,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0756,Student 0756,Evening,JEE Advanced,Nizamabad,10,2025-06-01,Enrolled,53
+STU0757,Student 0757,Evening,JEE Advanced,Nizamabad,30,2025-06-01,Enrolled,53
+STU0758,Student 0758,Weekend,JEE Advanced,Warangal,20,2025-06-01,Enrolled,53
+STU0759,Student 0759,Morning,JEE Main,Warangal,10,2025-06-01,Enrolled,53
+STU0760,Student 0760,Morning,JEE Main,Karimnagar,50,2025-06-01,Dropped Out,31
+STU0761,Student 0761,Morning,JEE Advanced,Vijayawada,50,2025-06-01,Enrolled,53
+STU0762,Student 0762,Evening,Foundation,Warangal,20,2025-06-01,Enrolled,53
+STU0763,Student 0763,Morning,JEE Main,Karimnagar,75,2025-06-01,Enrolled,53
+STU0764,Student 0764,Weekend,JEE Main,Nizamabad,10,2025-06-01,Enrolled,53
+STU0765,Student 0765,Evening,JEE Main,Nizamabad,50,2025-06-01,Dropped Out,49
+STU0766,Student 0766,Evening,JEE Main,Nizamabad,0,2025-06-01,Dropped Out,49
+STU0767,Student 0767,Weekend,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0768,Student 0768,Morning,JEE Main,Khammam,10,2025-06-01,Enrolled,53
+STU0769,Student 0769,Weekend,JEE Advanced,Warangal,0,2025-06-01,Dropped Out,38
+STU0770,Student 0770,Morning,JEE Main,Hyderabad,20,2025-06-01,Dropped Out,48
+STU0771,Student 0771,Evening,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0772,Student 0772,Weekend,JEE Main,Khammam,30,2025-06-01,Enrolled,53
+STU0773,Student 0773,Weekend,Foundation,Karimnagar,0,2025-06-01,Enrolled,53
+STU0774,Student 0774,Weekend,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0775,Student 0775,Morning,JEE Main,Khammam,75,2025-06-01,Enrolled,53
+STU0776,Student 0776,Weekend,JEE Main,Warangal,30,2025-06-01,Enrolled,53
+STU0777,Student 0777,Evening,JEE Advanced,Karimnagar,75,2025-06-01,Enrolled,53
+STU0778,Student 0778,Evening,Foundation,Warangal,20,2025-06-01,Dropped Out,34
+STU0779,Student 0779,Morning,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0780,Student 0780,Morning,JEE Main,Warangal,20,2025-06-01,Enrolled,53
+STU0781,Student 0781,Evening,JEE Main,Warangal,20,2025-06-01,Enrolled,53
+STU0782,Student 0782,Morning,JEE Advanced,Karimnagar,0,2025-06-01,Enrolled,53
+STU0783,Student 0783,Evening,Foundation,Hyderabad,50,2025-06-01,Enrolled,53
+STU0784,Student 0784,Weekend,JEE Main,Warangal,30,2025-06-01,Enrolled,53
+STU0785,Student 0785,Weekend,JEE Main,Karimnagar,30,2025-06-01,Enrolled,53
+STU0786,Student 0786,Morning,JEE Advanced,Vijayawada,20,2025-06-01,Enrolled,53
+STU0787,Student 0787,Weekend,JEE Advanced,Karimnagar,30,2025-06-01,Enrolled,53
+STU0788,Student 0788,Morning,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0789,Student 0789,Evening,JEE Main,Khammam,100,2025-06-01,Enrolled,53
+STU0790,Student 0790,Weekend,JEE Main,Khammam,10,2025-06-01,Enrolled,53
+STU0791,Student 0791,Morning,JEE Advanced,Warangal,0,2025-06-01,Enrolled,53
+STU0792,Student 0792,Morning,JEE Advanced,Nizamabad,0,2025-06-01,Enrolled,53
+STU0793,Student 0793,Morning,JEE Advanced,Karimnagar,30,2025-06-01,Enrolled,53
+STU0794,Student 0794,Evening,JEE Advanced,Karimnagar,100,2025-06-01,Enrolled,53
+STU0795,Student 0795,Weekend,JEE Main,Nizamabad,50,2025-06-01,Dropped Out,29
+STU0796,Student 0796,Morning,JEE Main,Hyderabad,30,2025-06-01,Enrolled,53
+STU0797,Student 0797,Morning,JEE Main,Vijayawada,100,2025-06-01,Enrolled,53
+STU0798,Student 0798,Evening,Foundation,Nizamabad,30,2025-06-01,Enrolled,53
+STU0799,Student 0799,Morning,JEE Advanced,Khammam,10,2025-06-01,Enrolled,53
+STU0800,Student 0800,Evening,JEE Main,Hyderabad,30,2025-06-01,Enrolled,53
+STU0801,Student 0801,Weekend,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0802,Student 0802,Weekend,JEE Advanced,Warangal,0,2025-06-01,Enrolled,53
+STU0803,Student 0803,Weekend,JEE Advanced,Warangal,10,2025-06-01,Dropped Out,28
+STU0804,Student 0804,Evening,JEE Advanced,Hyderabad,0,2025-06-01,Enrolled,53
+STU0805,Student 0805,Weekend,JEE Main,Karimnagar,75,2025-06-01,Enrolled,53
+STU0806,Student 0806,Morning,Foundation,Nizamabad,100,2025-06-01,Enrolled,53
+STU0807,Student 0807,Morning,JEE Advanced,Karimnagar,10,2025-06-01,Enrolled,53
+STU0808,Student 0808,Evening,JEE Advanced,Vijayawada,30,2025-06-01,Enrolled,53
+STU0809,Student 0809,Morning,JEE Advanced,Nizamabad,10,2025-06-01,Enrolled,53
+STU0810,Student 0810,Weekend,Foundation,Karimnagar,0,2025-06-01,Enrolled,53
+STU0811,Student 0811,Evening,Foundation,Khammam,10,2025-06-01,Enrolled,53
+STU0812,Student 0812,Weekend,JEE Advanced,Vijayawada,0,2025-06-01,Enrolled,53
+STU0813,Student 0813,Morning,JEE Main,Warangal,10,2025-06-01,Enrolled,53
+STU0814,Student 0814,Evening,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0815,Student 0815,Evening,JEE Advanced,Karimnagar,0,2025-06-01,Enrolled,53
+STU0816,Student 0816,Morning,JEE Advanced,Vijayawada,0,2025-06-01,Enrolled,53
+STU0817,Student 0817,Evening,JEE Main,Nizamabad,75,2025-06-01,Enrolled,53
+STU0818,Student 0818,Evening,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0819,Student 0819,Weekend,Foundation,Karimnagar,10,2025-06-01,Dropped Out,31
+STU0820,Student 0820,Evening,Foundation,Vijayawada,20,2025-06-01,Enrolled,53
+STU0821,Student 0821,Morning,Foundation,Warangal,10,2025-06-01,Dropped Out,43
+STU0822,Student 0822,Evening,JEE Main,Karimnagar,20,2025-06-01,Enrolled,53
+STU0823,Student 0823,Evening,JEE Advanced,Nizamabad,0,2025-06-01,Enrolled,53
+STU0824,Student 0824,Morning,JEE Advanced,Karimnagar,30,2025-06-01,Enrolled,53
+STU0825,Student 0825,Evening,JEE Main,Hyderabad,20,2025-06-01,Dropped Out,32
+STU0826,Student 0826,Morning,JEE Main,Hyderabad,30,2025-06-01,Enrolled,53
+STU0827,Student 0827,Morning,Foundation,Vijayawada,20,2025-06-01,Enrolled,53
+STU0828,Student 0828,Evening,JEE Main,Nizamabad,10,2025-06-01,Dropped Out,28
+STU0829,Student 0829,Morning,JEE Advanced,Warangal,10,2025-06-01,Enrolled,53
+STU0830,Student 0830,Evening,JEE Advanced,Warangal,0,2025-06-01,Dropped Out,47
+STU0831,Student 0831,Morning,JEE Advanced,Khammam,20,2025-06-01,Enrolled,53
+STU0832,Student 0832,Evening,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0833,Student 0833,Morning,JEE Advanced,Hyderabad,10,2025-06-01,Enrolled,53
+STU0834,Student 0834,Weekend,JEE Main,Hyderabad,30,2025-06-01,Enrolled,53
+STU0835,Student 0835,Morning,JEE Advanced,Khammam,0,2025-06-01,Dropped Out,36
+STU0836,Student 0836,Evening,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0837,Student 0837,Morning,JEE Advanced,Hyderabad,30,2025-06-01,Dropped Out,37
+STU0838,Student 0838,Morning,JEE Advanced,Warangal,10,2025-06-01,Enrolled,53
+STU0839,Student 0839,Evening,JEE Main,Khammam,50,2025-06-01,Enrolled,53
+STU0840,Student 0840,Weekend,JEE Main,Nizamabad,75,2025-06-01,Enrolled,53
+STU0841,Student 0841,Weekend,JEE Advanced,Warangal,75,2025-06-01,Enrolled,53
+STU0842,Student 0842,Morning,JEE Main,Warangal,10,2025-06-01,Dropped Out,47
+STU0843,Student 0843,Morning,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0844,Student 0844,Evening,JEE Main,Nizamabad,30,2025-06-01,Dropped Out,43
+STU0845,Student 0845,Evening,Foundation,Hyderabad,30,2025-06-01,Dropped Out,37
+STU0846,Student 0846,Morning,JEE Advanced,Warangal,30,2025-06-01,Dropped Out,35
+STU0847,Student 0847,Weekend,JEE Main,Vijayawada,10,2025-06-01,Enrolled,53
+STU0848,Student 0848,Evening,Foundation,Karimnagar,0,2025-06-01,Enrolled,53
+STU0849,Student 0849,Evening,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0850,Student 0850,Morning,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0851,Student 0851,Evening,JEE Main,Warangal,0,2025-06-01,Dropped Out,48
+STU0852,Student 0852,Morning,JEE Main,Vijayawada,75,2025-06-01,Enrolled,53
+STU0853,Student 0853,Weekend,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0854,Student 0854,Morning,JEE Advanced,Hyderabad,30,2025-06-01,Enrolled,53
+STU0855,Student 0855,Weekend,JEE Main,Nizamabad,75,2025-06-01,Enrolled,53
+STU0856,Student 0856,Weekend,JEE Advanced,Karimnagar,10,2025-06-01,Enrolled,53
+STU0857,Student 0857,Evening,JEE Main,Vijayawada,20,2025-06-01,Enrolled,53
+STU0858,Student 0858,Morning,JEE Main,Khammam,30,2025-06-01,Enrolled,53
+STU0859,Student 0859,Morning,JEE Main,Warangal,10,2025-06-01,Enrolled,53
+STU0860,Student 0860,Evening,JEE Advanced,Khammam,20,2025-06-01,Enrolled,53
+STU0861,Student 0861,Evening,JEE Advanced,Nizamabad,50,2025-06-01,Enrolled,53
+STU0862,Student 0862,Weekend,JEE Main,Warangal,30,2025-06-01,Enrolled,53
+STU0863,Student 0863,Morning,JEE Main,Nizamabad,50,2025-06-01,Dropped Out,48
+STU0864,Student 0864,Weekend,JEE Main,Nizamabad,100,2025-06-01,Enrolled,53
+STU0865,Student 0865,Morning,JEE Advanced,Vijayawada,10,2025-06-01,Enrolled,53
+STU0866,Student 0866,Morning,JEE Main,Vijayawada,30,2025-06-01,Enrolled,53
+STU0867,Student 0867,Morning,JEE Advanced,Khammam,30,2025-06-01,Dropped Out,32
+STU0868,Student 0868,Evening,JEE Main,Hyderabad,30,2025-06-01,Enrolled,53
+STU0869,Student 0869,Morning,JEE Main,Hyderabad,30,2025-06-01,Enrolled,53
+STU0870,Student 0870,Morning,JEE Advanced,Karimnagar,30,2025-06-01,Enrolled,53
+STU0871,Student 0871,Weekend,JEE Main,Khammam,50,2025-06-01,Enrolled,53
+STU0872,Student 0872,Evening,JEE Main,Karimnagar,10,2025-06-01,Enrolled,53
+STU0873,Student 0873,Morning,Foundation,Hyderabad,30,2025-06-01,Enrolled,53
+STU0874,Student 0874,Morning,JEE Main,Karimnagar,0,2025-06-01,Dropped Out,45
+STU0875,Student 0875,Evening,JEE Main,Warangal,20,2025-06-01,Enrolled,53
+STU0876,Student 0876,Morning,JEE Main,Nizamabad,50,2025-06-01,Enrolled,53
+STU0877,Student 0877,Morning,JEE Main,Karimnagar,50,2025-06-01,Dropped Out,50
+STU0878,Student 0878,Evening,JEE Advanced,Vijayawada,10,2025-06-01,Enrolled,53
+STU0879,Student 0879,Morning,JEE Main,Karimnagar,20,2025-06-01,Enrolled,53
+STU0880,Student 0880,Evening,Foundation,Nizamabad,10,2025-06-01,Dropped Out,45
+STU0881,Student 0881,Morning,JEE Advanced,Nizamabad,0,2025-06-01,Enrolled,53
+STU0882,Student 0882,Morning,Foundation,Vijayawada,0,2025-06-01,Enrolled,53
+STU0883,Student 0883,Morning,JEE Advanced,Karimnagar,75,2025-06-01,Enrolled,53
+STU0884,Student 0884,Morning,Foundation,Hyderabad,10,2025-06-01,Enrolled,53
+STU0885,Student 0885,Morning,JEE Advanced,Vijayawada,100,2025-06-01,Enrolled,53
+STU0886,Student 0886,Morning,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0887,Student 0887,Weekend,JEE Main,Karimnagar,30,2025-06-01,Enrolled,53
+STU0888,Student 0888,Weekend,JEE Advanced,Khammam,20,2025-06-01,Enrolled,53
+STU0889,Student 0889,Morning,JEE Main,Khammam,30,2025-06-01,Enrolled,53
+STU0890,Student 0890,Evening,JEE Advanced,Vijayawada,30,2025-06-01,Enrolled,53
+STU0891,Student 0891,Evening,JEE Main,Karimnagar,30,2025-06-01,Enrolled,53
+STU0892,Student 0892,Weekend,JEE Advanced,Hyderabad,75,2025-06-01,Enrolled,53
+STU0893,Student 0893,Morning,JEE Main,Vijayawada,20,2025-06-01,Dropped Out,52
+STU0894,Student 0894,Morning,Foundation,Nizamabad,0,2025-06-01,Enrolled,53
+STU0895,Student 0895,Morning,JEE Main,Nizamabad,0,2025-06-01,Dropped Out,51
+STU0896,Student 0896,Morning,JEE Main,Khammam,30,2025-06-01,Enrolled,53
+STU0897,Student 0897,Morning,JEE Advanced,Vijayawada,20,2025-06-01,Enrolled,53
+STU0898,Student 0898,Weekend,JEE Advanced,Khammam,20,2025-06-01,Enrolled,53
+STU0899,Student 0899,Weekend,JEE Advanced,Khammam,20,2025-06-01,Enrolled,53
+STU0900,Student 0900,Morning,Foundation,Karimnagar,10,2025-06-01,Dropped Out,31
+STU0901,Student 0901,Evening,JEE Main,Hyderabad,50,2025-06-01,Enrolled,53
+STU0902,Student 0902,Morning,JEE Advanced,Vijayawada,30,2025-06-01,Enrolled,53
+STU0903,Student 0903,Evening,JEE Main,Nizamabad,30,2025-06-01,Enrolled,53
+STU0904,Student 0904,Evening,JEE Main,Karimnagar,30,2025-06-01,Enrolled,53
+STU0905,Student 0905,Morning,JEE Main,Khammam,50,2025-06-01,Enrolled,53
+STU0906,Student 0906,Weekend,JEE Main,Nizamabad,20,2025-06-01,Enrolled,53
+STU0907,Student 0907,Weekend,JEE Advanced,Hyderabad,75,2025-06-01,Enrolled,53
+STU0908,Student 0908,Evening,JEE Advanced,Khammam,0,2025-06-01,Dropped Out,37
+STU0909,Student 0909,Evening,JEE Main,Vijayawada,30,2025-06-01,Enrolled,53
+STU0910,Student 0910,Evening,Foundation,Nizamabad,30,2025-06-01,Enrolled,53
+STU0911,Student 0911,Morning,JEE Main,Karimnagar,20,2025-06-01,Enrolled,53
+STU0912,Student 0912,Morning,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0913,Student 0913,Evening,JEE Advanced,Hyderabad,20,2025-06-01,Dropped Out,52
+STU0914,Student 0914,Morning,JEE Main,Hyderabad,10,2025-06-01,Dropped Out,42
+STU0915,Student 0915,Weekend,JEE Main,Karimnagar,75,2025-06-01,Enrolled,53
+STU0916,Student 0916,Evening,JEE Advanced,Karimnagar,10,2025-06-01,Enrolled,53
+STU0917,Student 0917,Evening,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0918,Student 0918,Morning,JEE Main,Hyderabad,20,2025-06-01,Enrolled,53
+STU0919,Student 0919,Weekend,JEE Advanced,Karimnagar,10,2025-06-01,Enrolled,53
+STU0920,Student 0920,Morning,JEE Main,Hyderabad,0,2025-06-01,Dropped Out,45
+STU0921,Student 0921,Morning,JEE Advanced,Hyderabad,20,2025-06-01,Enrolled,53
+STU0922,Student 0922,Morning,JEE Advanced,Vijayawada,20,2025-06-01,Enrolled,53
+STU0923,Student 0923,Evening,JEE Main,Karimnagar,0,2025-06-01,Enrolled,53
+STU0924,Student 0924,Weekend,JEE Main,Karimnagar,20,2025-06-01,Enrolled,53
+STU0925,Student 0925,Morning,JEE Main,Khammam,20,2025-06-01,Enrolled,53
+STU0926,Student 0926,Weekend,JEE Advanced,Khammam,50,2025-06-01,Enrolled,53
+STU0927,Student 0927,Morning,JEE Main,Vijayawada,10,2025-06-01,Enrolled,53
+STU0928,Student 0928,Evening,Foundation,Nizamabad,0,2025-06-01,Dropped Out,45
+STU0929,Student 0929,Morning,JEE Main,Hyderabad,75,2025-06-01,Enrolled,53
+STU0930,Student 0930,Evening,JEE Advanced,Khammam,20,2025-06-01,Enrolled,53
+STU0931,Student 0931,Evening,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0932,Student 0932,Evening,JEE Main,Nizamabad,50,2025-06-01,Enrolled,53
+STU0933,Student 0933,Morning,JEE Main,Khammam,0,2025-06-01,Enrolled,53
+STU0934,Student 0934,Weekend,JEE Advanced,Nizamabad,50,2025-06-01,Enrolled,53
+STU0935,Student 0935,Weekend,Foundation,Khammam,30,2025-06-01,Enrolled,53
+STU0936,Student 0936,Evening,JEE Main,Hyderabad,75,2025-06-01,Enrolled,53
+STU0937,Student 0937,Evening,JEE Main,Warangal,75,2025-06-01,Enrolled,53
+STU0938,Student 0938,Weekend,JEE Main,Karimnagar,0,2025-06-01,Dropped Out,52
+STU0939,Student 0939,Morning,JEE Main,Karimnagar,50,2025-06-01,Enrolled,53
+STU0940,Student 0940,Weekend,Foundation,Hyderabad,10,2025-06-01,Dropped Out,50
+STU0941,Student 0941,Morning,Foundation,Nizamabad,30,2025-06-01,Enrolled,53
+STU0942,Student 0942,Weekend,Foundation,Hyderabad,20,2025-06-01,Dropped Out,46
+STU0943,Student 0943,Morning,JEE Main,Khammam,0,2025-06-01,Enrolled,53
+STU0944,Student 0944,Morning,JEE Main,Hyderabad,0,2025-06-01,Dropped Out,43
+STU0945,Student 0945,Evening,JEE Advanced,Vijayawada,0,2025-06-01,Enrolled,53
+STU0946,Student 0946,Evening,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0947,Student 0947,Weekend,JEE Advanced,Karimnagar,0,2025-06-01,Enrolled,53
+STU0948,Student 0948,Weekend,JEE Main,Nizamabad,75,2025-06-01,Dropped Out,41
+STU0949,Student 0949,Morning,JEE Main,Nizamabad,20,2025-06-01,Enrolled,53
+STU0950,Student 0950,Morning,Foundation,Khammam,50,2025-06-01,Enrolled,53
+STU0951,Student 0951,Morning,JEE Main,Vijayawada,50,2025-06-01,Enrolled,53
+STU0952,Student 0952,Evening,Foundation,Khammam,30,2025-06-01,Enrolled,53
+STU0953,Student 0953,Evening,JEE Main,Karimnagar,10,2025-06-01,Enrolled,53
+STU0954,Student 0954,Weekend,JEE Main,Khammam,50,2025-06-01,Enrolled,53
+STU0955,Student 0955,Weekend,JEE Main,Nizamabad,30,2025-06-01,Dropped Out,49
+STU0956,Student 0956,Morning,JEE Main,Hyderabad,30,2025-06-01,Enrolled,53
+STU0957,Student 0957,Evening,JEE Main,Karimnagar,75,2025-06-01,Enrolled,53
+STU0958,Student 0958,Evening,JEE Main,Khammam,20,2025-06-01,Enrolled,53
+STU0959,Student 0959,Evening,JEE Advanced,Hyderabad,20,2025-06-01,Enrolled,53
+STU0960,Student 0960,Morning,Foundation,Khammam,50,2025-06-01,Dropped Out,40
+STU0961,Student 0961,Morning,JEE Main,Hyderabad,20,2025-06-01,Enrolled,53
+STU0962,Student 0962,Evening,JEE Main,Khammam,50,2025-06-01,Enrolled,53
+STU0963,Student 0963,Morning,JEE Main,Nizamabad,0,2025-06-01,Dropped Out,44
+STU0964,Student 0964,Weekend,JEE Advanced,Hyderabad,0,2025-06-01,Dropped Out,30
+STU0965,Student 0965,Morning,JEE Advanced,Nizamabad,20,2025-06-01,Enrolled,53
+STU0966,Student 0966,Evening,JEE Main,Hyderabad,0,2025-06-01,Enrolled,53
+STU0967,Student 0967,Evening,JEE Main,Karimnagar,100,2025-06-01,Enrolled,53
+STU0968,Student 0968,Weekend,JEE Main,Khammam,0,2025-06-01,Enrolled,53
+STU0969,Student 0969,Morning,JEE Main,Warangal,30,2025-06-01,Enrolled,53
+STU0970,Student 0970,Morning,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0971,Student 0971,Morning,Foundation,Vijayawada,75,2025-06-01,Enrolled,53
+STU0972,Student 0972,Evening,JEE Main,Vijayawada,10,2025-06-01,Enrolled,53
+STU0973,Student 0973,Morning,JEE Main,Hyderabad,0,2025-06-01,Dropped Out,52
+STU0974,Student 0974,Weekend,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0975,Student 0975,Morning,JEE Advanced,Warangal,20,2025-06-01,Enrolled,53
+STU0976,Student 0976,Morning,JEE Main,Hyderabad,100,2025-06-01,Enrolled,53
+STU0977,Student 0977,Evening,JEE Main,Warangal,100,2025-06-01,Enrolled,53
+STU0978,Student 0978,Weekend,JEE Main,Hyderabad,10,2025-06-01,Enrolled,53
+STU0979,Student 0979,Weekend,JEE Advanced,Khammam,20,2025-06-01,Enrolled,53
+STU0980,Student 0980,Evening,JEE Main,Khammam,0,2025-06-01,Enrolled,53
+STU0981,Student 0981,Evening,Foundation,Vijayawada,20,2025-06-01,Enrolled,53
+STU0982,Student 0982,Evening,JEE Main,Khammam,20,2025-06-01,Dropped Out,47
+STU0983,Student 0983,Evening,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0984,Student 0984,Morning,Foundation,Khammam,30,2025-06-01,Enrolled,53
+STU0985,Student 0985,Evening,JEE Advanced,Warangal,50,2025-06-01,Enrolled,53
+STU0986,Student 0986,Weekend,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0987,Student 0987,Morning,JEE Advanced,Nizamabad,0,2025-06-01,Dropped Out,48
+STU0988,Student 0988,Evening,JEE Main,Warangal,0,2025-06-01,Enrolled,53
+STU0989,Student 0989,Evening,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0990,Student 0990,Evening,JEE Advanced,Vijayawada,0,2025-06-01,Enrolled,53
+STU0991,Student 0991,Morning,JEE Advanced,Vijayawada,30,2025-06-01,Enrolled,53
+STU0992,Student 0992,Evening,JEE Main,Vijayawada,0,2025-06-01,Enrolled,53
+STU0993,Student 0993,Weekend,JEE Advanced,Nizamabad,30,2025-06-01,Dropped Out,46
+STU0994,Student 0994,Morning,JEE Main,Hyderabad,50,2025-06-01,Enrolled,53
+STU0995,Student 0995,Morning,JEE Main,Nizamabad,75,2025-06-01,Enrolled,53
+STU0996,Student 0996,Morning,Foundation,Nizamabad,30,2025-06-01,Enrolled,53
+STU0997,Student 0997,Morning,JEE Main,Nizamabad,0,2025-06-01,Enrolled,53
+STU0998,Student 0998,Weekend,JEE Advanced,Khammam,0,2025-06-01,Enrolled,53
+STU0999,Student 0999,Evening,JEE Advanced,Nizamabad,0,2025-06-01,Enrolled,53
+STU1000,Student 1000,Morning,JEE Advanced,Karimnagar,75,2025-06-01,Enrolled,53

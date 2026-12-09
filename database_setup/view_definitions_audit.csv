@@ -1,0 +1,81 @@
+"schemaname","viewname","definition"
+"public","attendance_summary"," SELECT student_id,
+    count(*) AS weeks_recorded,
+    sum(classes_attended) AS total_classes_attended,
+    sum(classes_held) AS total_classes_held,
+    round((((sum(classes_attended))::numeric * 100.0) / (NULLIF(sum(classes_held), 0))::numeric), 2) AS attendance_percentage
+   FROM attendance
+  GROUP BY student_id;"
+"public","student_attendance_summary"," SELECT student_id,
+    sum(classes_attended) AS total_classes_attended,
+    sum(classes_held) AS total_classes_held,
+    round((((sum(classes_attended))::numeric * 100.0) / (NULLIF(sum(classes_held), 0))::numeric), 2) AS attendance_percentage
+   FROM attendance
+  GROUP BY student_id;"
+"public","student_learning_analytics"," SELECT p.student_id,
+    p.student_name,
+    p.batch,
+    p.stream,
+    p.city,
+    p.dropout_status,
+    p.tests_attempted,
+    p.average_score,
+    a.total_classes_attended,
+    a.total_classes_held,
+    a.attendance_percentage
+   FROM (student_performance_summary p
+     LEFT JOIN student_attendance_summary a ON (((p.student_id)::text = (a.student_id)::text)));"
+"public","student_performance_summary"," SELECT s.student_id,
+    s.student_name,
+    s.batch,
+    s.stream,
+    s.city,
+    s.dropout_status,
+    count(tr.test_id) AS tests_attempted,
+    round(avg(tr.total_score), 2) AS average_score,
+    max(tr.total_score) AS highest_score,
+    min(tr.total_score) AS lowest_score,
+    round(avg(tr.time_spent_mins), 2) AS average_time_spent
+   FROM (students s
+     LEFT JOIN test_results tr ON (((s.student_id)::text = (tr.student_id)::text)))
+  GROUP BY s.student_id, s.student_name, s.batch, s.stream, s.city, s.dropout_status;"
+"public","topic_performance_summary"," SELECT subject,
+    topic,
+    count(*) AS total_records,
+    count(DISTINCT student_id) AS students_assessed,
+    sum(marks_obtained) AS total_marks_obtained,
+    sum(max_marks) AS total_max_marks,
+    round((((sum(marks_obtained))::numeric * 100.0) / (NULLIF(sum(max_marks), 0))::numeric), 2) AS topic_percentage
+   FROM topic_results
+  GROUP BY subject, topic;"
+"public","vw_mock_test_trend"," SELECT m.test_id,
+    m.test_name,
+    m.test_date,
+    count(tr.student_id) AS students_attempted,
+    round(avg(tr.total_score), 2) AS avg_score,
+    max(tr.total_score) AS highest_score,
+    min(tr.total_score) AS lowest_score
+   FROM (mock_tests m
+     JOIN test_results tr ON (((m.test_id)::text = (tr.test_id)::text)))
+  GROUP BY m.test_id, m.test_name, m.test_date;"
+"public","vw_student_attendance"," SELECT s.student_id,
+    s.student_name,
+    s.batch,
+    count(a.week_start) AS weeks_recorded,
+    sum(a.classes_attended) AS total_classes_attended,
+    sum(a.classes_held) AS total_classes_held,
+    round((((sum(a.classes_attended))::numeric * 100.0) / (NULLIF(sum(a.classes_held), 0))::numeric), 2) AS attendance_percentage
+   FROM (students s
+     LEFT JOIN attendance a ON (((s.student_id)::text = (a.student_id)::text)))
+  GROUP BY s.student_id, s.student_name, s.batch;"
+"public","vw_student_performance"," SELECT s.student_id,
+    s.student_name,
+    s.batch,
+    s.stream,
+    count(tr.test_id) AS tests_attempted,
+    round(avg(tr.total_score), 2) AS average_score,
+    max(tr.total_score) AS highest_score,
+    min(tr.total_score) AS lowest_score
+   FROM (students s
+     LEFT JOIN test_results tr ON (((s.student_id)::text = (tr.student_id)::text)))
+  GROUP BY s.student_id, s.student_name, s.batch, s.stream;"

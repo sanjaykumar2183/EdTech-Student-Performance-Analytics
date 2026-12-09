@@ -1,0 +1,52 @@
+"table_name","constraint_name","constraint_type","column_name","referenced_table","referenced_column","check_clause"
+"attendance","2200_16428_1_not_null","CHECK",NULL,NULL,NULL,"student_id IS NOT NULL"
+"attendance","2200_16428_2_not_null","CHECK",NULL,NULL,NULL,"week_start IS NOT NULL"
+"attendance","attendance_check","CHECK",NULL,"attendance","classes_attended","((classes_held >= classes_attended))"
+"attendance","attendance_check","CHECK",NULL,"attendance","classes_held","((classes_held >= classes_attended))"
+"attendance","attendance_classes_attended_check","CHECK",NULL,"attendance","classes_attended","((classes_attended >= 0))"
+"attendance","attendance_student_id_fkey","FOREIGN KEY","student_id","students","student_id",NULL
+"attendance","attendance_pkey","PRIMARY KEY","student_id","attendance","week_start",NULL
+"attendance","attendance_pkey","PRIMARY KEY","week_start","attendance","student_id",NULL
+"attendance","attendance_pkey","PRIMARY KEY","week_start","attendance","week_start",NULL
+"attendance","attendance_pkey","PRIMARY KEY","student_id","attendance","student_id",NULL
+"mock_tests","2200_16405_1_not_null","CHECK",NULL,NULL,NULL,"test_id IS NOT NULL"
+"mock_tests","2200_16405_2_not_null","CHECK",NULL,NULL,NULL,"test_date IS NOT NULL"
+"mock_tests","mock_tests_pkey","PRIMARY KEY","test_id","mock_tests","test_id",NULL
+"students","2200_16400_1_not_null","CHECK",NULL,NULL,NULL,"student_id IS NOT NULL"
+"students","2200_16400_2_not_null","CHECK",NULL,NULL,NULL,"student_name IS NOT NULL"
+"students","students_pkey","PRIMARY KEY","student_id","students","student_id",NULL
+"test_results","2200_16410_1_not_null","CHECK",NULL,NULL,NULL,"student_id IS NOT NULL"
+"test_results","2200_16410_2_not_null","CHECK",NULL,NULL,NULL,"test_id IS NOT NULL"
+"test_results","test_results_chem_score_check","CHECK",NULL,"test_results","chem_score","(((chem_score >= 0) AND (chem_score <= 100)))"
+"test_results","test_results_math_score_check","CHECK",NULL,"test_results","math_score","(((math_score >= 0) AND (math_score <= 100)))"
+"test_results","test_results_physics_score_check","CHECK",NULL,"test_results","physics_score","(((physics_score >= 0) AND (physics_score <= 100)))"
+"test_results","test_results_student_id_fkey","FOREIGN KEY","student_id","students","student_id",NULL
+"test_results","test_results_test_id_fkey","FOREIGN KEY","test_id","mock_tests","test_id",NULL
+"test_results","test_results_pkey","PRIMARY KEY","student_id","test_results","test_id",NULL
+"test_results","test_results_pkey","PRIMARY KEY","test_id","test_results","student_id",NULL
+"test_results","test_results_pkey","PRIMARY KEY","test_id","test_results","test_id",NULL
+"test_results","test_results_pkey","PRIMARY KEY","student_id","test_results","student_id",NULL
+"topic_results","2200_16440_1_not_null","CHECK",NULL,NULL,NULL,"student_id IS NOT NULL"
+"topic_results","2200_16440_2_not_null","CHECK",NULL,NULL,NULL,"test_id IS NOT NULL"
+"topic_results","2200_16440_3_not_null","CHECK",NULL,NULL,NULL,"subject IS NOT NULL"
+"topic_results","2200_16440_4_not_null","CHECK",NULL,NULL,NULL,"topic IS NOT NULL"
+"topic_results","topic_results_check","CHECK",NULL,"topic_results","marks_obtained","(((marks_obtained >= 0) AND (marks_obtained <= max_marks)))"
+"topic_results","topic_results_check","CHECK",NULL,"topic_results","max_marks","(((marks_obtained >= 0) AND (marks_obtained <= max_marks)))"
+"topic_results","topic_results_student_id_fkey","FOREIGN KEY","student_id","students","student_id",NULL
+"topic_results","topic_results_test_id_fkey","FOREIGN KEY","test_id","mock_tests","test_id",NULL
+"topic_results","topic_results_pkey","PRIMARY KEY","student_id","topic_results","subject",NULL
+"topic_results","topic_results_pkey","PRIMARY KEY","student_id","topic_results","topic",NULL
+"topic_results","topic_results_pkey","PRIMARY KEY","test_id","topic_results","student_id",NULL
+"topic_results","topic_results_pkey","PRIMARY KEY","test_id","topic_results","test_id",NULL
+"topic_results","topic_results_pkey","PRIMARY KEY","test_id","topic_results","subject",NULL
+"topic_results","topic_results_pkey","PRIMARY KEY","test_id","topic_results","topic",NULL
+"topic_results","topic_results_pkey","PRIMARY KEY","subject","topic_results","student_id",NULL
+"topic_results","topic_results_pkey","PRIMARY KEY","subject","topic_results","test_id",NULL
+"topic_results","topic_results_pkey","PRIMARY KEY","subject","topic_results","subject",NULL
+"topic_results","topic_results_pkey","PRIMARY KEY","subject","topic_results","topic",NULL
+"topic_results","topic_results_pkey","PRIMARY KEY","topic","topic_results","student_id",NULL
+"topic_results","topic_results_pkey","PRIMARY KEY","topic","topic_results","test_id",NULL
+"topic_results","topic_results_pkey","PRIMARY KEY","topic","topic_results","subject",NULL
+"topic_results","topic_results_pkey","PRIMARY KEY","topic","topic_results","topic",NULL
+"topic_results","topic_results_pkey","PRIMARY KEY","student_id","topic_results","test_id",NULL
+"topic_results","topic_results_pkey","PRIMARY KEY","student_id","topic_results","student_id",NULL
